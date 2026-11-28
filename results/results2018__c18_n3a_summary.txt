@@ -1,0 +1,178 @@
+{
+  "dataset": "2018",
+  "mode": "run",
+  "attack_target": "N2_retrained_fusion_seed5",
+  "rf_type_clf": {
+    "overall_acc": 0.9996,
+    "per_type": {
+      "Brute Force -Web": {
+        "n_test": 17,
+        "acc": 1.0
+      },
+      "Brute Force -XSS": {
+        "n_test": 6,
+        "acc": 1.0
+      },
+      "DoS attacks-GoldenEye": {
+        "n_test": 3105,
+        "acc": 0.9994
+      },
+      "DoS attacks-Hulk": {
+        "n_test": 10890,
+        "acc": 1.0
+      },
+      "DoS attacks-SlowHTTPTest": {
+        "n_test": 4,
+        "acc": 0.5
+      },
+      "DoS attacks-Slowloris": {
+        "n_test": 743,
+        "acc": 1.0
+      },
+      "FTP-BruteForce": {
+        "n_test": 4,
+        "acc": 0.25
+      },
+      "SQL Injection": {
+        "n_test": 3,
+        "acc": 0.3333
+      },
+      "SSH-Bruteforce": {
+        "n_test": 7054,
+        "acc": 1.0
+      }
+    }
+  },
+  "real_holdout_proxy_calibration": {
+    "n": 21826,
+    "env_pass": 0.9482,
+    "type_pass": 0.9995,
+    "pass_both": 0.948,
+    "per_type_env_pass": {
+      "Brute Force -Web": 0.9412,
+      "Brute Force -XSS": 0.8333,
+      "DoS attacks-GoldenEye": 0.9481,
+      "DoS attacks-Hulk": 0.941,
+      "DoS attacks-SlowHTTPTest": 0.75,
+      "DoS attacks-Slowloris": 0.9664,
+      "FTP-BruteForce": 0.5,
+      "SQL Injection": 0.3333,
+      "SSH-Bruteforce": 0.958
+    }
+  },
+  "defining_features": [
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Total Length of Fwd Packets",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Subflow Fwd Bytes",
+    "Avg Fwd Segment Size",
+    "act_data_pkt_fwd",
+    "Flow Duration",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Subflow Fwd Packets",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+  ],
+  "old_evader_proxy_share": {
+    "H0": {
+      "n_evaders": 14,
+      "pass_type_clf": 0.0,
+      "pass_envelope": 0.0,
+      "pass_both": 0.0
+    },
+    "H2": {
+      "n_evaders": 15,
+      "pass_type_clf": 0.0,
+      "pass_envelope": 0.0,
+      "pass_both": 0.0
+    }
+  },
+  "constrained_attack": {
+    "H0": {
+      "q200": {
+        "detection_under_constraint": 1.0,
+        "frac_valid": 0.0003,
+        "frac_valid_and_evades": 0.0,
+        "n_rows": 3021,
+        "types_cannot_evade": [
+          "Brute Force -Web",
+          "Brute Force -XSS",
+          "DoS attacks-GoldenEye",
+          "DoS attacks-Hulk",
+          "DoS attacks-SlowHTTPTest",
+          "DoS attacks-Slowloris",
+          "FTP-BruteForce",
+          "SQL Injection",
+          "SSH-Bruteforce"
+        ],
+        "n_types_cannot_evade": 9,
+        "n_types_total": 9
+      },
+      "q1000_sub": {
+        "detection_under_constraint": 1.0,
+        "frac_valid": 0.0,
+        "frac_valid_and_evades": 0.0,
+        "n_rows": 400,
+        "types_cannot_evade": [
+          "FTP-BruteForce",
+          "SSH-Bruteforce"
+        ],
+        "n_types_cannot_evade": 2,
+        "n_types_total": 2
+      }
+    },
+    "H2": {
+      "q200": {
+        "detection_under_constraint": 1.0,
+        "frac_valid": 0.0013,
+        "frac_valid_and_evades": 0.0,
+        "n_rows": 3021,
+        "types_cannot_evade": [
+          "Brute Force -Web",
+          "Brute Force -XSS",
+          "DoS attacks-GoldenEye",
+          "DoS attacks-Hulk",
+          "DoS attacks-SlowHTTPTest",
+          "DoS attacks-Slowloris",
+          "FTP-BruteForce",
+          "SQL Injection",
+          "SSH-Bruteforce"
+        ],
+        "n_types_cannot_evade": 9,
+        "n_types_total": 9
+      },
+      "q1000_sub": {
+        "detection_under_constraint": 1.0,
+        "frac_valid": 0.0,
+        "frac_valid_and_evades": 0.0,
+        "n_rows": 400,
+        "types_cannot_evade": [
+          "FTP-BruteForce",
+          "SSH-Bruteforce"
+        ],
+        "n_types_cannot_evade": 2,
+        "n_types_total": 2
+      }
+    }
+  },
+  "free_disk_GB": 5.47
+}

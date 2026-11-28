@@ -1,0 +1,18 @@
+{
+  "c18_i_A3.parquet": "05d408f8dc275e7d127ee9137e1422200ac8530cdb071b5830f0ae7d2c373dd4",
+  "c18_i_A_tree_seed5.joblib": "469f39c732e8f1b78a11a9fae0104e863e2e9c7ad76c407ae2b088180a579cd5",
+  "c18_i_A_tree_seed6.joblib": "b7720e5b6216291dd69e1d92069305c3c8ad2668c131e11ed1bccbc44e95f677",
+  "c18_i_A_tree_seed7.joblib": "814d81ce2a44c4844c9ec451994fab60e4245074e2ac8af71a07969a3285939d",
+  "c18_i_A_tree_seed8.joblib": "8f59770fa4b4a16287393f2aa73479a459899316103d8623916c9b279a1f07a0",
+  "c18_i_A_tree_seed9.joblib": "81b73911df300875db0929747769a8767f21e69d8b338b8f48edf44f49e55140",
+  "c18_i_B_s3_seed5.joblib": "6660f8ae4911faafd85d281d08f79e2cbe820ef556dd063ff6257ef18263ef57",
+  "c18_i_B_fusion_seed5.joblib": "132d2593bd6e4e9f4d82417855676aee43a2c1ee8984b59efba02e60dd9190e0",
+  "c18_i_B_s3_seed6.joblib": "1da0e510afda502f1d28024a909a930b8d31c7fa577647a9838aeb8b73abba25",
+  "c18_i_B_fusion_seed6.joblib": "b3ddff83dd20f7daa676128e09c9454e522a8b336c6b1783ca1ae120c14d592c",
+  "c18_i_B_s3_seed7.joblib": "b463d58c07312fbd500bf2a922974db9eb6d2bde4920a17b731de4a5dd2fbbe2",
+  "c18_i_B_fusion_seed7.joblib": "cd4966a42daee9ea391dc50cea9ec19757390e4195198459b91838c9dad0958b",
+  "c18_i_B_s3_seed8.joblib": "1871e4f7605317cb97ee6ba06847398227c7967bdf53c419ab5ce8a8b1176357",
+  "c18_i_B_fusion_seed8.joblib": "1fad5c620040265e0dc477ad0e26344ee3ed265df16547d404ae8bd2a780638f",
+  "c18_i_B_s3_seed9.joblib": "dca4c02a43699cf412be2f034c8814a5e2184c2252fb7e111b2642c1b948f871",
+  "c18_i_B_fusion_seed9.joblib": "9ea1a955e28850af3cc7018f802b1cef42efb2b8e00eed206c84ba5797e008a7"
+}

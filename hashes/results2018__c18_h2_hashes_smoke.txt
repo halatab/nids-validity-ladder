@@ -1,0 +1,6 @@
+{
+  "c18_h2_s3_seed42_smoke.joblib": "88b3b7cfd3cdb217b216e77a51faffda99e92265947f5f8106b7f60871945c1a",
+  "c18_h2_fusion_seed42_smoke.joblib": "968dfadbc09d9bbfda4951ebbad8aa318eec831ff93d37d036e4706091d3e660",
+  "c18_h2_s3_seed1_smoke.joblib": "a90657d8130057f6772e6fe3cd04b3f0e0be84a15c24a9def8240eb55c737426",
+  "c18_h2_fusion_seed1_smoke.joblib": "0b8b32b7bd97378326bcdcd480776f61520a68f7cd142840abd3e74c6546b5f6"
+}

@@ -1,0 +1,8 @@
+{
+  "impG_criteria.json": "ad696cf84ff8cc796437baf8e942b51a2a6ae1b1ab61b03bf90a2b8a1a7ee60c",
+  "impF_s3.joblib": "9fd004fcbd5d727f466070cf87a03dbf270468fa0c6aa9c4b23861507e086401",
+  "impF_fusion.joblib": "c5e1fd1dc5891ac1fcc5a4caad339ef96d3437d08a37decdbbe020c8af3e8258",
+  "impD_round2_s2.joblib": "1bdba60d07af45e9304aefead8327bd7e501bbea8538a1d453309a2ee8fa40b1",
+  "kitnet_model.joblib": "cacedbe5f0c1336e9c8f60d1cd1a70e6e6f43afc27d5c92142045f3d8da27234",
+  "fusion_frozen.joblib": "2f54b3a688560fdfbb5ababb5d0618e2e18325404805b60f870a23d59616e1a6"
+}

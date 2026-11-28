@@ -1,0 +1,196 @@
+{
+  "dataset": "CIC-IDS2017",
+  "mode": "run",
+  "n_rows": 3013,
+  "attacker": "packet-realisable (27 unrealisable modifiable feats pinned to original) vs full relaxed; H0 200q + H2 DE 200q; rule on; +300%",
+  "frozen_dropped_feats": 27,
+  "free_modifiable_feats": 16,
+  "detection_note": "higher detection = weaker attack. attack_power_lost = detect_realisable - detect_full (>0 means restriction weakened the attack / defence detects more).",
+  "records": [
+    {
+      "target": "a_original_fusion",
+      "attacker": "H0",
+      "clean_detect": 0.5566,
+      "detect_full": 0.001,
+      "detect_full_CI": [
+        0.0,
+        0.0023
+      ],
+      "detect_realisable": 0.4079,
+      "detect_real_CI": [
+        0.3903,
+        0.4238
+      ],
+      "paired_diff_real_minus_full": 0.4069,
+      "paired_diff_CI": [
+        0.3893,
+        0.4232
+      ],
+      "attack_power_lost": 0.4069,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "a_original_fusion",
+      "attacker": "H2",
+      "clean_detect": 0.5566,
+      "detect_full": 0.0013,
+      "detect_full_CI": [
+        0.0003,
+        0.0027
+      ],
+      "detect_realisable": 0.4364,
+      "detect_real_CI": [
+        0.4182,
+        0.4534
+      ],
+      "paired_diff_real_minus_full": 0.4351,
+      "paired_diff_CI": [
+        0.4175,
+        0.4524
+      ],
+      "attack_power_lost": 0.4351,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "b_improved_undef_fusion",
+      "attacker": "H0",
+      "clean_detect": 0.9867,
+      "detect_full": 0.2098,
+      "detect_full_CI": [
+        0.1962,
+        0.2254
+      ],
+      "detect_realisable": 0.5483,
+      "detect_real_CI": [
+        0.531,
+        0.5655
+      ],
+      "paired_diff_real_minus_full": 0.3385,
+      "paired_diff_CI": [
+        0.3199,
+        0.3545
+      ],
+      "attack_power_lost": 0.3385,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "b_improved_undef_fusion",
+      "attacker": "H2",
+      "clean_detect": 0.9867,
+      "detect_full": 0.2088,
+      "detect_full_CI": [
+        0.1952,
+        0.2244
+      ],
+      "detect_realisable": 0.376,
+      "detect_real_CI": [
+        0.3591,
+        0.3933
+      ],
+      "paired_diff_real_minus_full": 0.1673,
+      "paired_diff_CI": [
+        0.1543,
+        0.1802
+      ],
+      "attack_power_lost": 0.1673,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_fusion",
+      "attacker": "H0",
+      "clean_detect": 0.9569,
+      "detect_full": 0.9227,
+      "detect_full_CI": [
+        0.9134,
+        0.9316
+      ],
+      "detect_realisable": 0.8895,
+      "detect_real_CI": [
+        0.8785,
+        0.9001
+      ],
+      "paired_diff_real_minus_full": -0.0332,
+      "paired_diff_CI": [
+        -0.0408,
+        -0.0256
+      ],
+      "attack_power_lost": -0.0332,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_fusion",
+      "attacker": "H2",
+      "clean_detect": 0.9569,
+      "detect_full": 0.9107,
+      "detect_full_CI": [
+        0.9011,
+        0.92
+      ],
+      "detect_realisable": 0.9061,
+      "detect_real_CI": [
+        0.8961,
+        0.916
+      ],
+      "paired_diff_real_minus_full": -0.0046,
+      "paired_diff_CI": [
+        -0.0103,
+        0.001
+      ],
+      "attack_power_lost": -0.0046,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_s3",
+      "attacker": "H0",
+      "clean_detect": 0.9452,
+      "detect_full": 0.918,
+      "detect_full_CI": [
+        0.9081,
+        0.9276
+      ],
+      "detect_realisable": 0.918,
+      "detect_real_CI": [
+        0.9081,
+        0.9276
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_s3",
+      "attacker": "H2",
+      "clean_detect": 0.9452,
+      "detect_full": 0.9071,
+      "detect_full_CI": [
+        0.8964,
+        0.9167
+      ],
+      "detect_realisable": 0.9071,
+      "detect_real_CI": [
+        0.8964,
+        0.9167
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    }
+  ],
+  "free_disk_GB": 2.71
+}

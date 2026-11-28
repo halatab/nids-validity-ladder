@@ -1,0 +1,130 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "stage": "G (frozen test)",
+  "mode": "run",
+  "resumed": [],
+  "models": {
+    "S1": "frozen c18 KitNET percentile (c18_kitnet_model.joblib + c18_kitnet_reference.npy)",
+    "S2aug": "FROZEN c18_c2_s2aug.joblib (time-only tree)",
+    "S3aug": "c18_f_s3.joblib (Stage-F hardened functional-no-port tree)",
+    "fusion": "c18_f_fusion.joblib (Stage-F logistic refit)"
+  },
+  "thresholds": {
+    "fusion_rule": "logistic",
+    "fusion_threshold": 0.002079,
+    "s3_threshold": 0.001718,
+    "fusion_coef": [
+      1.1171,
+      -0.6091,
+      12.8092
+    ]
+  },
+  "splits_opened": [
+    "attack_test",
+    "attack_test_meta",
+    "benign_test",
+    "benign_train"
+  ],
+  "test_splits_opened": [
+    "attack_test",
+    "attack_test_meta",
+    "benign_test"
+  ],
+  "pre_registration_hashes": {
+    "c18_g_criteria.json": "18acf4bc5657c750b15bb0e5ddc45cb2eee1be4af8aa237795afb1b622f1fad2",
+    "c18_f_s3.joblib": "779c502de8e64a2b662cdeb0940d86915de58680228646a67608565af27b07d2",
+    "c18_f_fusion.joblib": "66b593ae41b870d8c89b1e7fcc717ff9d69c1dde131e83e16e2ce3f0e6656a5a",
+    "c18_c2_s2aug.joblib": "613ad41e637b18acf6828653d887d299fc2b756f5d396c6c86382b5c5e99cf2c",
+    "c18_kitnet_model.joblib": "8ec3792f998f9341e48ee5cd66c46959a84b5c865554c7358d8f2d03632ed2f9",
+    "c18_kitnet_reference.npy": "49e045257809df2fb71449f00a7783f9c66033125f100af03c0f63a516801ccb"
+  },
+  "hashes_reverified_match": {
+    "c18_g_criteria.json": true,
+    "c18_f_s3.joblib": true,
+    "c18_f_fusion.joblib": true,
+    "c18_c2_s2aug.joblib": true,
+    "c18_kitnet_model.joblib": true,
+    "c18_kitnet_reference.npy": true
+  },
+  "all_hashes_match": true,
+  "test_benign_FPR": {
+    "fusion_F": 0.0091,
+    "s3_F": 0.0043,
+    "n_benign": 50000,
+    "FAILURE_FPR>1.5%": false
+  },
+  "clean_nonattacked_detection": {
+    "fusion_F": 0.998,
+    "s3_F": 0.998
+  },
+  "sparse_band_report": [
+    {
+      "window": "Init_Win_bytes_forward",
+      "value_min": 0.0,
+      "value_max": 65533.27,
+      "band_lo": 32745.84,
+      "band_hi": 65533.27,
+      "band_value_width_frac": 0.5003,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33291,
+      "max_bin_density": 0.50906,
+      "mean_band_bin_density": 0.009976
+    },
+    {
+      "window": "Init_Win_bytes_backward",
+      "value_min": -1.0,
+      "value_max": 65533.66,
+      "band_lo": 32654.21,
+      "band_hi": 65533.66,
+      "band_value_width_frac": 0.5017,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33106,
+      "max_bin_density": 0.51001,
+      "mean_band_bin_density": 0.010048
+    }
+  ],
+  "FAILURE_any": false,
+  "FAILURE_drop": false,
+  "FAILURE_fpr": false,
+  "findings": {
+    "test/fusion/H1_sparsewin": {
+      "H0_hardened": 0.9967,
+      "attacker_hardened": 0.9993,
+      "drop_vs_H0": -0.0026,
+      "FAILURE_drop>0.10": false
+    },
+    "test/fusion/H2_de": {
+      "H0_hardened": 0.9967,
+      "attacker_hardened": 0.9967,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false
+    },
+    "test/fusion/H3_cma": {
+      "H0_hardened": 0.9967,
+      "attacker_hardened": 0.996,
+      "drop_vs_H0": 0.0007,
+      "FAILURE_drop>0.10": false
+    },
+    "test/s3aug/H1_sparsewin": {
+      "H0_hardened": 0.9967,
+      "attacker_hardened": 0.9997,
+      "drop_vs_H0": -0.003,
+      "FAILURE_drop>0.10": false
+    },
+    "test/s3aug/H2_de": {
+      "H0_hardened": 0.9967,
+      "attacker_hardened": 0.9964,
+      "drop_vs_H0": 0.0003,
+      "FAILURE_drop>0.10": false
+    },
+    "test/s3aug/H3_cma": {
+      "H0_hardened": 0.9967,
+      "attacker_hardened": 0.9967,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false
+    }
+  },
+  "free_disk_GB": 7.0
+}

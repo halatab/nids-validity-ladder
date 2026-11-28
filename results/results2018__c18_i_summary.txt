@@ -1,0 +1,553 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "mode": "run",
+  "design_seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "attacker_seed": 42,
+  "cma_seed": 123,
+  "A3": {
+    "A2": 83579,
+    "new_evaders": 10568,
+    "A3_total": 94147
+  },
+  "note": "EVAL seeds 5-9 never used to design/tune. Option A members = Stage-H recipe on fresh seeds (H0+H2). Option A ensembles & Option B under H0+H2+H3. A3 built from design seeds only (seed-42 harvest reused from Stage F). Calibration fixed at seed-42 (relaxed_vs_s2/kitnet from Stage-F) except relaxed_vs_s3 (regen per model).",
+  "per_model": [
+    {
+      "model": "A_mem_s5",
+      "seed": 5,
+      "option": "A_member_freshseed",
+      "benign_FPR_fusion": 0.0092,
+      "benign_FPR_s3": 0.0089,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9954,
+      "s3_H2": 0.9967,
+      "fusion_H2_drop": 0.0,
+      "s3_H2_drop": 0.0,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "A_mem_s6",
+      "seed": 6,
+      "option": "A_member_freshseed",
+      "benign_FPR_fusion": 0.0092,
+      "benign_FPR_s3": 0.0044,
+      "clean_fusion": 0.9983,
+      "clean_s3": 0.9983,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9954,
+      "fusion_H2": 0.9954,
+      "s3_H2": 0.9954,
+      "fusion_H2_drop": 0.0,
+      "s3_H2_drop": 0.0,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "A_mem_s7",
+      "seed": 7,
+      "option": "A_member_freshseed",
+      "benign_FPR_fusion": 0.0092,
+      "benign_FPR_s3": 0.0044,
+      "clean_fusion": 0.9983,
+      "clean_s3": 0.9983,
+      "fusion_H0": 0.993,
+      "s3_H0": 0.9954,
+      "fusion_H2": 0.6766,
+      "s3_H2": 0.6733,
+      "fusion_H2_drop": 0.3164,
+      "s3_H2_drop": 0.3221,
+      "FAIL>0.10": true,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "A_mem_s8",
+      "seed": 8,
+      "option": "A_member_freshseed",
+      "benign_FPR_fusion": 0.0093,
+      "benign_FPR_s3": 0.0045,
+      "clean_fusion": 0.9983,
+      "clean_s3": 0.9983,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9954,
+      "fusion_H2": 0.9954,
+      "s3_H2": 0.9954,
+      "fusion_H2_drop": 0.0,
+      "s3_H2_drop": 0.0,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "A_mem_s9",
+      "seed": 9,
+      "option": "A_member_freshseed",
+      "benign_FPR_fusion": 0.0091,
+      "benign_FPR_s3": 0.0087,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9954,
+      "s3_H2": 0.9967,
+      "fusion_H2_drop": 0.0,
+      "s3_H2_drop": 0.0,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "A_ens_eval",
+      "seed": "[5, 6, 7, 8, 9]",
+      "option": "A_ensemble",
+      "benign_FPR_fusion": 0.0091,
+      "benign_FPR_s3": 0.0092,
+      "clean_fusion": 0.9987,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.996,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.996,
+      "s3_H3": 0.9967,
+      "fusion_H2_drop": -0.0006,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0006,
+      "s3_H3_drop": 0.0,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "A_ens_design",
+      "seed": "[42, 1, 2, 3, 4]",
+      "option": "A_ensemble",
+      "benign_FPR_fusion": 0.0091,
+      "benign_FPR_s3": 0.0091,
+      "clean_fusion": 0.9987,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9964,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.9967,
+      "s3_H3": 0.9967,
+      "fusion_H2_drop": -0.001,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0013,
+      "s3_H3_drop": 0.0,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "B_s5",
+      "seed": 5,
+      "option": "B_A3_freshseed",
+      "benign_FPR_fusion": 0.0089,
+      "benign_FPR_s3": 0.0091,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9957,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.996,
+      "s3_H3": 0.996,
+      "fusion_H2_drop": -0.0003,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0006,
+      "s3_H3_drop": 0.0007,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "B_s6",
+      "seed": 6,
+      "option": "B_A3_freshseed",
+      "benign_FPR_fusion": 0.0091,
+      "benign_FPR_s3": 0.0091,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9964,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.996,
+      "s3_H3": 0.996,
+      "fusion_H2_drop": -0.001,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0006,
+      "s3_H3_drop": 0.0007,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "B_s7",
+      "seed": 7,
+      "option": "B_A3_freshseed",
+      "benign_FPR_fusion": 0.0091,
+      "benign_FPR_s3": 0.009,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9957,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.996,
+      "s3_H3": 0.996,
+      "fusion_H2_drop": -0.0003,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0006,
+      "s3_H3_drop": 0.0007,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "B_s8",
+      "seed": 8,
+      "option": "B_A3_freshseed",
+      "benign_FPR_fusion": 0.0092,
+      "benign_FPR_s3": 0.0092,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9957,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.996,
+      "s3_H3": 0.996,
+      "fusion_H2_drop": -0.0003,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0006,
+      "s3_H3_drop": 0.0007,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    },
+    {
+      "model": "B_s9",
+      "seed": 9,
+      "option": "B_A3_freshseed",
+      "benign_FPR_fusion": 0.0089,
+      "benign_FPR_s3": 0.009,
+      "clean_fusion": 0.999,
+      "clean_s3": 0.9997,
+      "fusion_H0": 0.9954,
+      "s3_H0": 0.9967,
+      "fusion_H2": 0.9957,
+      "s3_H2": 0.9967,
+      "fusion_H3": 0.996,
+      "s3_H3": 0.996,
+      "fusion_H2_drop": -0.0003,
+      "s3_H2_drop": 0.0,
+      "fusion_H3_drop": -0.0006,
+      "s3_H3_drop": 0.0007,
+      "FAIL>0.10": false,
+      "H2_checker_pass": 1.0
+    }
+  ],
+  "aggregate": {
+    "optionA_members_freshseed(H0+H2)": {
+      "fusion_H0": {
+        "mean": 0.9949,
+        "std": 0.0011,
+        "min": 0.993,
+        "max": 0.9954,
+        "range": 0.0024
+      },
+      "fusion_H2": {
+        "mean": 0.9316,
+        "std": 0.1426,
+        "min": 0.6766,
+        "max": 0.9954,
+        "range": 0.3188
+      },
+      "s3_H0": {
+        "mean": 0.9959,
+        "std": 0.0007,
+        "min": 0.9954,
+        "max": 0.9967,
+        "range": 0.0013
+      },
+      "s3_H2": {
+        "mean": 0.9315,
+        "std": 0.1443,
+        "min": 0.6733,
+        "max": 0.9967,
+        "range": 0.3234
+      },
+      "benign_FPR_fusion": {
+        "mean": 0.0092,
+        "std": 0.0001,
+        "min": 0.0091,
+        "max": 0.0093,
+        "range": 0.0002
+      },
+      "benign_FPR_s3": {
+        "mean": 0.0062,
+        "std": 0.0024,
+        "min": 0.0044,
+        "max": 0.0089,
+        "range": 0.0045
+      },
+      "clean_fusion": {
+        "mean": 0.9986,
+        "std": 0.0004,
+        "min": 0.9983,
+        "max": 0.999,
+        "range": 0.0007
+      },
+      "clean_s3": {
+        "mean": 0.9989,
+        "std": 0.0008,
+        "min": 0.9983,
+        "max": 0.9997,
+        "range": 0.0014
+      },
+      "fusion_H2_drop": {
+        "mean": 0.0633,
+        "std": 0.1415,
+        "min": 0.0,
+        "max": 0.3164,
+        "range": 0.3164
+      },
+      "s3_H2_drop": {
+        "mean": 0.0644,
+        "std": 0.144,
+        "min": 0.0,
+        "max": 0.3221,
+        "range": 0.3221
+      }
+    },
+    "optionA_ensembles(H0+H2+H3)": {
+      "fusion_H0": {
+        "mean": 0.9954,
+        "std": 0.0,
+        "min": 0.9954,
+        "max": 0.9954,
+        "range": 0.0
+      },
+      "fusion_H2": {
+        "mean": 0.9962,
+        "std": 0.0003,
+        "min": 0.996,
+        "max": 0.9964,
+        "range": 0.0004
+      },
+      "s3_H0": {
+        "mean": 0.9967,
+        "std": 0.0,
+        "min": 0.9967,
+        "max": 0.9967,
+        "range": 0.0
+      },
+      "s3_H2": {
+        "mean": 0.9967,
+        "std": 0.0,
+        "min": 0.9967,
+        "max": 0.9967,
+        "range": 0.0
+      },
+      "benign_FPR_fusion": {
+        "mean": 0.0091,
+        "std": 0.0,
+        "min": 0.0091,
+        "max": 0.0091,
+        "range": 0.0
+      },
+      "benign_FPR_s3": {
+        "mean": 0.0092,
+        "std": 0.0001,
+        "min": 0.0091,
+        "max": 0.0092,
+        "range": 0.0001
+      },
+      "clean_fusion": {
+        "mean": 0.9987,
+        "std": 0.0,
+        "min": 0.9987,
+        "max": 0.9987,
+        "range": 0.0
+      },
+      "clean_s3": {
+        "mean": 0.9997,
+        "std": 0.0,
+        "min": 0.9997,
+        "max": 0.9997,
+        "range": 0.0
+      },
+      "fusion_H2_drop": {
+        "mean": -0.0008,
+        "std": 0.0003,
+        "min": -0.001,
+        "max": -0.0006,
+        "range": 0.0004
+      },
+      "s3_H2_drop": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "range": 0.0
+      },
+      "fusion_H3": {
+        "mean": 0.9964,
+        "std": 0.0005,
+        "min": 0.996,
+        "max": 0.9967,
+        "range": 0.0007
+      },
+      "s3_H3": {
+        "mean": 0.9967,
+        "std": 0.0,
+        "min": 0.9967,
+        "max": 0.9967,
+        "range": 0.0
+      },
+      "fusion_H3_drop": {
+        "mean": -0.0009,
+        "std": 0.0005,
+        "min": -0.0013,
+        "max": -0.0006,
+        "range": 0.0007
+      },
+      "s3_H3_drop": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "range": 0.0
+      }
+    },
+    "optionB_A3_freshseed(H0+H2+H3)": {
+      "fusion_H0": {
+        "mean": 0.9954,
+        "std": 0.0,
+        "min": 0.9954,
+        "max": 0.9954,
+        "range": 0.0
+      },
+      "fusion_H2": {
+        "mean": 0.9958,
+        "std": 0.0003,
+        "min": 0.9957,
+        "max": 0.9964,
+        "range": 0.0007
+      },
+      "s3_H0": {
+        "mean": 0.9967,
+        "std": 0.0,
+        "min": 0.9967,
+        "max": 0.9967,
+        "range": 0.0
+      },
+      "s3_H2": {
+        "mean": 0.9967,
+        "std": 0.0,
+        "min": 0.9967,
+        "max": 0.9967,
+        "range": 0.0
+      },
+      "benign_FPR_fusion": {
+        "mean": 0.009,
+        "std": 0.0001,
+        "min": 0.0089,
+        "max": 0.0092,
+        "range": 0.0003
+      },
+      "benign_FPR_s3": {
+        "mean": 0.0091,
+        "std": 0.0001,
+        "min": 0.009,
+        "max": 0.0092,
+        "range": 0.0002
+      },
+      "clean_fusion": {
+        "mean": 0.999,
+        "std": 0.0,
+        "min": 0.999,
+        "max": 0.999,
+        "range": 0.0
+      },
+      "clean_s3": {
+        "mean": 0.9997,
+        "std": 0.0,
+        "min": 0.9997,
+        "max": 0.9997,
+        "range": 0.0
+      },
+      "fusion_H2_drop": {
+        "mean": -0.0004,
+        "std": 0.0003,
+        "min": -0.001,
+        "max": -0.0003,
+        "range": 0.0007
+      },
+      "s3_H2_drop": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "range": 0.0
+      },
+      "fusion_H3": {
+        "mean": 0.996,
+        "std": 0.0,
+        "min": 0.996,
+        "max": 0.996,
+        "range": 0.0
+      },
+      "s3_H3": {
+        "mean": 0.996,
+        "std": 0.0,
+        "min": 0.996,
+        "max": 0.996,
+        "range": 0.0
+      },
+      "fusion_H3_drop": {
+        "mean": -0.0006,
+        "std": 0.0,
+        "min": -0.0006,
+        "max": -0.0006,
+        "range": 0.0
+      },
+      "s3_H3_drop": {
+        "mean": 0.0007,
+        "std": 0.0,
+        "min": 0.0007,
+        "max": 0.0007,
+        "range": 0.0
+      }
+    }
+  },
+  "failures_drop>0.10": [
+    {
+      "model": "A_mem_s7",
+      "seed": 7,
+      "option": "A_member_freshseed"
+    }
+  ],
+  "FAILURE_any": true,
+  "stageH_baseline_2018": {
+    "fusion_H2_mean": 0.8685,
+    "fusion_H2_std": 0.1743,
+    "any_fail": true,
+    "failing_seeds": [
+      1,
+      2
+    ],
+    "note": "single tree on A2, design seeds; BIMODAL (3/5 hold, 2/5 collapse)"
+  },
+  "free_disk_GB": 3.2
+}

@@ -1,0 +1,96 @@
+{
+  "resumed_sets": [],
+  "checksums": {
+    "before": true,
+    "after": true
+  },
+  "test_sample_rows": 6225,
+  "n_types": 9,
+  "type_counts": {
+    "Brute Force -Web": 114,
+    "Brute Force -XSS": 40,
+    "DoS attacks-GoldenEye": 1500,
+    "DoS attacks-Hulk": 1500,
+    "DoS attacks-SlowHTTPTest": 27,
+    "DoS attacks-Slowloris": 1500,
+    "FTP-BruteForce": 27,
+    "SQL Injection": 17,
+    "SSH-Bruteforce": 1500
+  },
+  "small_types(<300)": [
+    "Brute Force -Web",
+    "Brute Force -XSS",
+    "DoS attacks-SlowHTTPTest",
+    "FTP-BruteForce",
+    "SQL Injection"
+  ],
+  "large_types(>=300)": [
+    "DoS attacks-GoldenEye",
+    "DoS attacks-Hulk",
+    "DoS attacks-Slowloris",
+    "SSH-Bruteforce"
+  ],
+  "fusion_detection_by_condition": {
+    "A_original": 0.9945,
+    "B_level2_adaptive": 0.9772,
+    "C_fullrelaxed_ruleON_0": 0.9782,
+    "D_fullrelaxed_ruleON_300": 0.9772
+  },
+  "worst_condition": "B_level2_adaptive",
+  "worst_fusion_detection": 0.9772,
+  "benign_test_FPR": {
+    "fusion": 0.0084,
+    "S3aug": 0.0083,
+    "orig_fusion": 0.0095,
+    "n": 50000
+  },
+  "rule_violation_share": {
+    "A_original": 0.0,
+    "B_level2_adaptive": 0.5412,
+    "C_fullrelaxed_ruleON_0": 0.0,
+    "D_fullrelaxed_ruleON_300": 0.0
+  },
+  "attacker_used": {
+    "A_original": "none (original rows)",
+    "B_level2_adaptive": "idsgan_generator_seed (Level-1) + 200-query adaptive (rule OFF)",
+    "C_fullrelaxed_ruleON_0": "idsgan_generator_seed (Level-1) + 200-query adaptive (rule ON, +0%)",
+    "D_fullrelaxed_ruleON_300": "idsgan_generator_seed (Level-1) + 200-query adaptive (rule ON, +300%)"
+  },
+  "secondary_fusion_minus_S3aug_by_condition": {
+    "A_original": -0.0048,
+    "B_level2_adaptive": -0.008,
+    "C_fullrelaxed_ruleON_0": -0.008,
+    "D_fullrelaxed_ruleON_300": -0.008
+  },
+  "secondary_fusion_minus_S3aug_paired_lb": {
+    "A_original": -0.0066,
+    "B_level2_adaptive": -0.0103,
+    "C_fullrelaxed_ruleON_0": -0.0103,
+    "D_fullrelaxed_ruleON_300": -0.0103
+  },
+  "PRIMARY_criteria": {
+    "P1_worst_fusion>=0.80": {
+      "pass": true,
+      "value": 0.9772,
+      "worst_condition": "B_level2_adaptive"
+    },
+    "P2_benign_test_FPR<=1.2%": {
+      "pass": true,
+      "value": 0.0084
+    },
+    "P3a_noninferior_vs_S3aug(paired_lb>-0.02)": {
+      "pass": true,
+      "paired_lb": -0.0103
+    },
+    "P3b_beats_{KitNET,S2aug,orig_fusion}(paired_lb>0)": {
+      "pass": true,
+      "paired_lb": {
+        "KitNET": 0.9703,
+        "S2aug": 0.6153,
+        "orig_fusion": 0.8403
+      }
+    }
+  },
+  "PRIMARY_ALL_PASS": true,
+  "free_disk_GB": 6.1
+}

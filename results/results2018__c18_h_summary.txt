@@ -1,0 +1,83 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "mode": "run",
+  "resumed": [],
+  "sample_rows": 3021,
+  "n_types": 9,
+  "fusion_rule": "logistic",
+  "fusion_thr": 0.0022,
+  "s3aug_thr": 0.001508,
+  "sparse_band_report": [
+    {
+      "window": "Init_Win_bytes_forward",
+      "value_min": 0.0,
+      "value_max": 65533.27,
+      "band_lo": 32745.84,
+      "band_hi": 65533.27,
+      "band_value_width_frac": 0.5003,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33291,
+      "max_bin_density": 0.50906,
+      "mean_band_bin_density": 0.009976
+    },
+    {
+      "window": "Init_Win_bytes_backward",
+      "value_min": -1.0,
+      "value_max": 65533.66,
+      "band_lo": 32654.21,
+      "band_hi": 65533.66,
+      "band_value_width_frac": 0.5017,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33106,
+      "max_bin_density": 0.51001,
+      "mean_band_bin_density": 0.010048
+    }
+  ],
+  "attacker_used": {
+    "H0_hillclimb": "Gaussian hill-climb (impR.search), rule ON, +300%, L1 gen seed",
+    "H1_sparsewin": "hill-climb, windows confined to sparse high band, rule ON, +300%",
+    "H2_de": "differential evolution (NP=20,F=0.6,CR=0.9), rule ON, +300%, L1 gen seed"
+  },
+  "FAILURE_any_drop>0.10": true,
+  "findings": {
+    "main/fusion/H1_sparsewin": {
+      "H0": 0.9937,
+      "attacker": 0.999,
+      "drop": -0.0053,
+      "FAILURE_drop>0.10": false
+    },
+    "main/fusion/H2_de": {
+      "H0": 0.9937,
+      "attacker": 0.7878,
+      "drop": 0.2059,
+      "FAILURE_drop>0.10": true
+    },
+    "main/s3aug/H1_sparsewin": {
+      "H0": 0.9964,
+      "attacker": 0.9997,
+      "drop": -0.0033,
+      "FAILURE_drop>0.10": false
+    },
+    "main/s3aug/H2_de": {
+      "H0": 0.9964,
+      "attacker": 0.8534,
+      "drop": 0.143,
+      "FAILURE_drop>0.10": true
+    },
+    "deep/fusion/H2_de@1000": {
+      "H0@200": 0.9905,
+      "H2@1000": 0.6999,
+      "drop": 0.2906,
+      "FAILURE_drop>0.10": true
+    },
+    "deep/s3aug/H2_de@1000": {
+      "H0@200": 0.995,
+      "H2@1000": 0.8447,
+      "drop": 0.1503,
+      "FAILURE_drop>0.10": true
+    }
+  },
+  "free_disk_GB": 3.2
+}

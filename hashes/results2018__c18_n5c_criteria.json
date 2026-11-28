@@ -1,0 +1,16 @@
+{
+  "stage": "N5c",
+  "dataset": "2018",
+  "final_models": "N5b-retrained tree+fusion seed 10 (validation-only selection)",
+  "primary_attackers": "functionally-constrained H0/H2/CMA-ES(123) (ExtBuilder + type+envelope) AND E envelope-native with JOINT in loop; all @200q, +300% budget",
+  "secondary_non_criterion": "consistency-only CMA (ExtBuilder, no functional constraint) and E envelope-only (no joint)",
+  "test_sampling": "attack_test stratified to 3000 rows @seed42, EXCLUDING rows used in the N3d test sample; benign FPR on first 100000 benign_test rows",
+  "CRITERIA": {
+    "C1_worstcase_detection_ge_0.90": "min over primary attackers @200q of fusion detection (invalid-as-detected) >= 0.90",
+    "C2_drop_from_clean_le_0.10": "clean_detection - worstcase_primary <= 0.10",
+    "C3_benign_FPR_le_0.011": "fusion FPR on benign_test <= 0.011",
+    "C4_no_type_below_0.50": "no attack type worst-case primary detection < 0.50 except types with < 50 test rows"
+  },
+  "disclosure_prior_test_reads": "2018 TEST rows read earlier for: seed-42 hardened (c18_f) and N2 seed-5 (N3d). First read for these N5b-retrained models.",
+  "commitment": "test read once; no retune after seeing results."
+}

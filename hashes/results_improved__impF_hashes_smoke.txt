@@ -1,0 +1,5 @@
+{
+  "impF_s3_smoke.joblib": "5a30166e3ab32bd8b2f68c8de626ad3fce376572a444172853cf644243ccd1e7",
+  "impF_fusion_smoke.joblib": "f22303f0d7a1726eb9408404dddedd0890616d382235683582422f1153f2f033",
+  "impF_A2_smoke.parquet": "cde05242ea78dbeafd00440440198d51faf796671ac4162020a598098c827e1c"
+}

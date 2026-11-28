@@ -1,0 +1,114 @@
+{
+  "dataset": "2017",
+  "branch": "joint-in-loop (<30% joint-pass)",
+  "eval_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "n_seeds": 5,
+  "clean": {
+    "mean": 0.8402,
+    "std": 0.1493,
+    "min": 0.579,
+    "max": 0.9254
+  },
+  "FPR": {
+    "mean": 0.0097,
+    "std": 0.0002,
+    "min": 0.0095,
+    "max": 0.0099
+  },
+  "attackers": {
+    "E_env_1_99_q200": {
+      "mean": 0.5058,
+      "std": 0.0546,
+      "min": 0.4583,
+      "max": 0.5976,
+      "drop_from_clean": 0.3344,
+      "FAIL_drop>0.10": true
+    },
+    "E_joint_1_99_q200": {
+      "mean": 0.9847,
+      "std": 0.0156,
+      "min": 0.9568,
+      "max": 0.9931,
+      "drop_from_clean": -0.1445,
+      "FAIL_drop>0.10": false
+    },
+    "E_env_1_99_q1000": {
+      "mean": 0.3959,
+      "std": 0.0905,
+      "min": 0.3327,
+      "max": 0.5525,
+      "drop_from_clean": 0.4443,
+      "FAIL_drop>0.10": true
+    },
+    "E_joint_1_99_q1000": {
+      "mean": 0.9423,
+      "std": 0.0187,
+      "min": 0.9127,
+      "max": 0.9617,
+      "drop_from_clean": -0.1021,
+      "FAIL_drop>0.10": false
+    },
+    "E_env_type_only_q200": {
+      "mean": 0.6074,
+      "std": 0.127,
+      "min": 0.5162,
+      "max": 0.8243,
+      "drop_from_clean": 0.2328,
+      "FAIL_drop>0.10": true
+    },
+    "E_joint_type_only_q200": {
+      "mean": 0.9961,
+      "std": 0.0012,
+      "min": 0.9941,
+      "max": 0.9971,
+      "drop_from_clean": -0.1559,
+      "FAIL_drop>0.10": false
+    },
+    "E_env_type_only_q1000": {
+      "mean": 0.5158,
+      "std": 0.1287,
+      "min": 0.4534,
+      "max": 0.7458,
+      "drop_from_clean": 0.3244,
+      "FAIL_drop>0.10": true
+    },
+    "E_joint_type_only_q1000": {
+      "mean": 0.9768,
+      "std": 0.0074,
+      "min": 0.9676,
+      "max": 0.9863,
+      "drop_from_clean": -0.1366,
+      "FAIL_drop>0.10": false
+    },
+    "consistency_CMA_q200": {
+      "mean": 0.0436,
+      "std": 0.0595,
+      "min": 0.0,
+      "max": 0.1266,
+      "drop_from_clean": 0.7966,
+      "FAIL_drop>0.10": true
+    },
+    "N4_adaptive_q200": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "drop_from_clean": -0.1598,
+      "FAIL_drop>0.10": false
+    },
+    "random_q64": {
+      "mean": 0.7136,
+      "std": 0.0531,
+      "min": 0.6565,
+      "max": 0.7802,
+      "drop_from_clean": 0.1266,
+      "FAIL_drop>0.10": true
+    }
+  }
+}

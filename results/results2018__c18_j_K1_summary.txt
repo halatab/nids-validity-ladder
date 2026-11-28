@@ -1,0 +1,382 @@
+{
+  "dataset": "2018",
+  "mode": "run",
+  "extractor": "Java CICFlowMeter-V4 (official; built this session)",
+  "time_unit": "Java emits microseconds -> NO rescale (scale 1). pip had needed x1e6.",
+  "tolerance": "|ext-sim| <= 0.10*|sim| + 1.0",
+  "note_control": "control = original unmodified attack flows synthesised to pcap and re-extracted with the SAME Java tool that built the dataset; residual control gap = synthesis fidelity ceiling (packet realisation), NOT extractor mismatch.",
+  "csvs_copied_to": "<REPO_ROOT>\\results2018\\c18_j_cfm_java",
+  "join_accounting": {
+    "H0": {
+      "exact1": 2281,
+      "split": 740,
+      "lost": 0,
+      "n_sim_flows": 3021,
+      "n_extracted_raw": 4148
+    },
+    "H2": {
+      "exact1": 1993,
+      "split": 1028,
+      "lost": 0,
+      "n_sim_flows": 3021,
+      "n_extracted_raw": 4101
+    },
+    "control": {
+      "exact1": 2972,
+      "split": 49,
+      "lost": 0,
+      "n_sim_flows": 3021,
+      "n_extracted_raw": 3070
+    }
+  },
+  "J4_per_feature_grouped_JAVA": {
+    "H0": {
+      "n_flows": 3021,
+      "groups": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.0,
+          "corr_median": 0.1381,
+          "within_tol_share_mean": 0.636
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.0,
+          "corr_median": 0.1381,
+          "within_tol_share_mean": 0.5677
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.9848,
+          "corr_median": 0.0066,
+          "within_tol_share_mean": 0.3611
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.0038,
+          "corr_median": 0.0354,
+          "within_tol_share_mean": 0.5503
+        }
+      }
+    },
+    "H2": {
+      "n_flows": 3021,
+      "groups": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.3636,
+          "corr_median": 0.0752,
+          "within_tol_share_mean": 0.5874
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.9141,
+          "corr_median": 0.0746,
+          "within_tol_share_mean": 0.4549
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.9883,
+          "corr_median": 0.0065,
+          "within_tol_share_mean": 0.3266
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.6667,
+          "corr_median": 0.0234,
+          "within_tol_share_mean": 0.5061
+        }
+      }
+    },
+    "control": {
+      "n_flows": 3021,
+      "groups": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.0,
+          "corr_median": 0.8383,
+          "within_tol_share_mean": 0.7017
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.3987,
+          "corr_median": 0.9336,
+          "within_tol_share_mean": 0.6142
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.0,
+          "corr_median": 0.825,
+          "within_tol_share_mean": 0.774
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.0,
+          "corr_median": 0.8311,
+          "within_tol_share_mean": 0.7243
+        }
+      }
+    }
+  },
+  "J5_detection_sim_vs_ext_JAVA": {
+    "H0": {
+      "n_flows": 3021,
+      "kitnet": {
+        "sim_detect_rate": 0.0007,
+        "ext_detect_rate": 1.0,
+        "agree_share": 0.0007
+      },
+      "timing_tree": {
+        "sim_detect_rate": 0.6892,
+        "ext_detect_rate": 0.4297,
+        "agree_share": 0.2618
+      },
+      "hardened_tree": {
+        "sim_detect_rate": 0.9954,
+        "ext_detect_rate": 0.6382,
+        "agree_share": 0.6375
+      },
+      "hardened_fusion": {
+        "sim_detect_rate": 0.9954,
+        "ext_detect_rate": 0.8186,
+        "agree_share": 0.816,
+        "evasion": {
+          "sim_evasive": 14,
+          "stay_evasive": 3,
+          "became_detected": 11,
+          "stay_evasive_frac": 0.2143
+        }
+      }
+    },
+    "H2": {
+      "n_flows": 3021,
+      "kitnet": {
+        "sim_detect_rate": 0.379,
+        "ext_detect_rate": 1.0,
+        "agree_share": 0.379
+      },
+      "timing_tree": {
+        "sim_detect_rate": 0.9712,
+        "ext_detect_rate": 0.184,
+        "agree_share": 0.1804
+      },
+      "hardened_tree": {
+        "sim_detect_rate": 0.9957,
+        "ext_detect_rate": 0.6018,
+        "agree_share": 0.5995
+      },
+      "hardened_fusion": {
+        "sim_detect_rate": 0.9957,
+        "ext_detect_rate": 0.8815,
+        "agree_share": 0.8779,
+        "evasion": {
+          "sim_evasive": 13,
+          "stay_evasive": 1,
+          "became_detected": 12,
+          "stay_evasive_frac": 0.0769
+        }
+      }
+    },
+    "control": {
+      "n_flows": 3021,
+      "kitnet": {
+        "sim_detect_rate": 0.0248,
+        "ext_detect_rate": 1.0,
+        "agree_share": 0.0248
+      },
+      "timing_tree": {
+        "sim_detect_rate": 0.9851,
+        "ext_detect_rate": 0.48,
+        "agree_share": 0.4856
+      },
+      "hardened_tree": {
+        "sim_detect_rate": 0.9983,
+        "ext_detect_rate": 0.2738,
+        "agree_share": 0.2741
+      },
+      "hardened_fusion": {
+        "sim_detect_rate": 0.9983,
+        "ext_detect_rate": 0.7008,
+        "agree_share": 0.6991,
+        "evasion": {
+          "sim_evasive": 5,
+          "stay_evasive": 0,
+          "became_detected": 5,
+          "stay_evasive_frac": 0.0
+        }
+      }
+    }
+  },
+  "PIP_for_comparison": {
+    "J4": {
+      "H0": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.0078,
+          "corr_median": 0.39,
+          "within_tol_share_mean": 0.6122
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.1973,
+          "corr_median": 0.3839,
+          "within_tol_share_mean": 0.5489
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.7805,
+          "corr_median": -0.05,
+          "within_tol_share_mean": 0.2934
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.25,
+          "corr_median": 0.0811,
+          "within_tol_share_mean": 0.5128
+        }
+      },
+      "H2": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.3529,
+          "corr_median": 0.596,
+          "within_tol_share_mean": 0.5737
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.7837,
+          "corr_median": 0.3812,
+          "within_tol_share_mean": 0.4553
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.9893,
+          "corr_median": -0.0002,
+          "within_tol_share_mean": 0.2546
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.8185,
+          "corr_median": 0.0719,
+          "within_tol_share_mean": 0.4742
+        }
+      },
+      "control": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.1418,
+          "corr_median": 0.8652,
+          "within_tol_share_mean": 0.652
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.2852,
+          "corr_median": 0.9759,
+          "within_tol_share_mean": 0.5213
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.5497,
+          "corr_median": 0.8388,
+          "within_tol_share_mean": 0.4197
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.1665,
+          "corr_median": 0.8551,
+          "within_tol_share_mean": 0.5796
+        }
+      }
+    },
+    "J5": {
+      "H0": {
+        "n_flows": 3021,
+        "kitnet": {
+          "sim_detect_rate": 0.0003,
+          "ext_detect_rate": 1.0,
+          "agree_share": 0.0003
+        },
+        "timing_tree": {
+          "sim_detect_rate": 0.6892,
+          "ext_detect_rate": 0.0073,
+          "agree_share": 0.3174
+        },
+        "hardened_tree": {
+          "sim_detect_rate": 0.9954,
+          "ext_detect_rate": 0.5081,
+          "agree_share": 0.5094
+        },
+        "fusion": {
+          "sim_detect_rate": 0.9954,
+          "ext_detect_rate": 0.7183,
+          "agree_share": 0.717
+        },
+        "fusion_evasion": {
+          "sim_evasive_flows": 14,
+          "stay_evasive_after_extract": 5,
+          "become_detected_after_extract": 9,
+          "stay_evasive_frac": 0.3571
+        }
+      },
+      "H2": {
+        "n_flows": 3021,
+        "kitnet": {
+          "sim_detect_rate": 0.475,
+          "ext_detect_rate": 1.0,
+          "agree_share": 0.475
+        },
+        "timing_tree": {
+          "sim_detect_rate": 0.9712,
+          "ext_detect_rate": 0.0305,
+          "agree_share": 0.0593
+        },
+        "hardened_tree": {
+          "sim_detect_rate": 0.9954,
+          "ext_detect_rate": 0.5094,
+          "agree_share": 0.5108
+        },
+        "fusion": {
+          "sim_detect_rate": 0.9954,
+          "ext_detect_rate": 0.851,
+          "agree_share": 0.8477
+        },
+        "fusion_evasion": {
+          "sim_evasive_flows": 14,
+          "stay_evasive_after_extract": 2,
+          "become_detected_after_extract": 12,
+          "stay_evasive_frac": 0.1429
+        }
+      },
+      "control": {
+        "n_flows": 3021,
+        "kitnet": {
+          "sim_detect_rate": 0.0248,
+          "ext_detect_rate": 1.0,
+          "agree_share": 0.0248
+        },
+        "timing_tree": {
+          "sim_detect_rate": 0.9851,
+          "ext_detect_rate": 0.0139,
+          "agree_share": 0.0288
+        },
+        "hardened_tree": {
+          "sim_detect_rate": 0.9983,
+          "ext_detect_rate": 0.5091,
+          "agree_share": 0.5074
+        },
+        "fusion": {
+          "sim_detect_rate": 0.9983,
+          "ext_detect_rate": 0.9954,
+          "agree_share": 0.9937
+        },
+        "fusion_evasion": {
+          "sim_evasive_flows": 5,
+          "stay_evasive_after_extract": 0,
+          "become_detected_after_extract": 5,
+          "stay_evasive_frac": 0.0
+        }
+      }
+    }
+  },
+  "free_disk_GB": 6.53
+}

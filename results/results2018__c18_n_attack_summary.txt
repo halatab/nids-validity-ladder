@@ -1,0 +1,50 @@
+{
+  "dataset": "2018",
+  "mode": "run",
+  "n": 3021,
+  "attack_target": "hardened_fusion",
+  "budget": "+300%",
+  "repair": "extended (Stage N)",
+  "clean_detect": {
+    "hardened_tree": 0.9983,
+    "hardened_fusion": 0.9983
+  },
+  "attackers": {
+    "H0": {
+      "validity_ext_rule_violations": 0,
+      "base_ordering_violations": 0,
+      "models": {
+        "hardened_tree": {
+          "clean": 0.9983,
+          "attacked_detect": 0.6319,
+          "drop_from_clean": 0.3664
+        },
+        "hardened_fusion": {
+          "clean": 0.9983,
+          "attacked_detect": 0.6319,
+          "drop_from_clean": 0.3664
+        }
+      },
+      "hardened_fusion_old_checker_detect": 0.9954,
+      "power_lost_vs_old_checker": -0.3635
+    },
+    "H2": {
+      "validity_ext_rule_violations": 0,
+      "base_ordering_violations": 0,
+      "models": {
+        "hardened_tree": {
+          "clean": 0.9983,
+          "attacked_detect": 0.6286,
+          "drop_from_clean": 0.3697
+        },
+        "hardened_fusion": {
+          "clean": 0.9983,
+          "attacked_detect": 0.6286,
+          "drop_from_clean": 0.3697
+        }
+      },
+      "hardened_fusion_old_checker_detect": 0.9954,
+      "power_lost_vs_old_checker": -0.3668
+    }
+  }
+}

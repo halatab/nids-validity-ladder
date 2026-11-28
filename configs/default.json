@@ -1,0 +1,57 @@
+{
+  "datasets": {
+    "2017": {
+      "split_dir": "splits",
+      "results_dir": "results_improved",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html"
+    },
+    "2018": {
+      "split_dir": "results2018/splits",
+      "results_dir": "results2018",
+      "source": "https://www.unb.ca/cic/datasets/ids-2018.html"
+    }
+  },
+  "seeds": {
+    "design": [
+      42,
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "cma_es": 123
+  },
+  "attack": {
+    "budgets": [
+      200,
+      1000
+    ],
+    "relaxed_budget_pct": 300
+  },
+  "thresholds": {
+    "benign_fpr": 0.01,
+    "joint_knn_k": 5,
+    "joint_ref_max": 500,
+    "envelope_pct": [
+      1,
+      99
+    ]
+  },
+  "java_cfm": {
+    "home": "<SET_PATH_TO_CICFlowMeter-4.0_dist>",
+    "jdk8_home": "<SET_PATH_TO_JDK8>"
+  },
+  "note": "Fill dataset split dirs + java_cfm before running packet round-trips. Models are re-created by the stage scripts or supplied out-of-band (hashes in hashes/)."
+}

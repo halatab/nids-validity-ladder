@@ -1,0 +1,13 @@
+# Pinned versions used for the robustness evaluation (CPU).
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.15.0+cpu    # only for the Step-6 GAN surrogate; CPU build
+scapy==2.8.0         # packet synthesiser v2 (pcap writing)
+joblib==1.6.0
+pyarrow==26.0.1
+cicflowmeter==0.5.0  # OPTIONAL pure-python extractor; the paper-grade extractor is the external
+                     # Java CICFlowMeter V4 (see README) -- pip cicflowmeter is a caveated fallback.
+# External, NOT pip-installable:
+#   - Java CICFlowMeter V4 (ISCX/ahlashkari) + a JDK 8 + Npcap (Windows) for packet re-extraction.

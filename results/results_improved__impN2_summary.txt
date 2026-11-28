@@ -1,0 +1,389 @@
+{
+  "dataset": "2017",
+  "mode": "run",
+  "design_seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "harvest_N": 3000,
+  "harvest_attackers": [
+    "H0",
+    "H2"
+  ],
+  "eval_attackers": [
+    "H0",
+    "H2",
+    "H3cma123"
+  ],
+  "q": 200,
+  "q1k": 1000,
+  "note": "extended checker (ExtBuilder) in harvest AND eval; hardened tree+fusion RETRAINED on A3_ext; frozen S2+KitNET reused; harvest on 3000 train rows (Stage I used 10000).",
+  "new_evaders_added": 23000,
+  "hashes_file": "impN2_hashes.txt",
+  "hashes": {
+    "impN2_A3.parquet": "324115bff322d503674da4dd46e172003e92b6a0dbdc9c3dcec718420bab9255",
+    "impN2_s3_seed5.joblib": "074a250a8da0db995b9da041b54e1bf5ad23ae7b85eb0b5182e55dd4eef97ac5",
+    "impN2_fusion_seed5.joblib": "7bfb8b4bc9734aac1e0399fc54d88782481c3d777b0631ed987b5c024378e2b1",
+    "impN2_s3_seed6.joblib": "c437e1753fc3306c7d0044af9963d5e5a3e2865afa64fdf8510b1cf420d817a2",
+    "impN2_fusion_seed6.joblib": "40103cb3c654c26150d517675a7d88ed5f0d88aaccf40e3c918947afa4bcb37c",
+    "impN2_s3_seed7.joblib": "093dc7d170a7a491396401a687db739d43199bff11e189441539c51e4d20fdfb",
+    "impN2_fusion_seed7.joblib": "86ddeeec9b3cb4da5ba6437008553783fb999b29142f5fbfb48ef4742870ecb1",
+    "impN2_s3_seed8.joblib": "2ac174342272223fd8ec5f5e7bb1c95720cf064b3fb6bbe5e12cfe8d57f74518",
+    "impN2_fusion_seed8.joblib": "9c2d66640ecaa3bdef77072ad288600304ef2281c6c7e0309bda4f829312d9d1",
+    "impN2_s3_seed9.joblib": "8e8c35b224bf1980312b5cd798dc47186b7127ec55f9b471c251c30c2f4aea66",
+    "impN2_fusion_seed9.joblib": "d6d9250da2bfadb20408bd68e3d16146062b390bdbcb206cbc0de1d0d487db0b"
+  },
+  "per_seed": [
+    {
+      "seed": 5,
+      "fusion_rule": "weighted",
+      "FPR_fusion": 0.0096,
+      "FPR_s3": 0.0094,
+      "clean_fusion": 0.9532,
+      "clean_s3": 0.9343,
+      "fusion_H0": 0.461,
+      "s3_H0": 0.4617,
+      "fusion_H2": 0.4564,
+      "s3_H2": 0.461,
+      "fusion_H3": 0.457,
+      "s3_H3": 0.4547,
+      "fusion_H0_1kq": 0.16,
+      "fusion_H2_1kq": 0.1875,
+      "fusion_H3_1kq": 0.1875,
+      "fusion_H2_drop": 0.0046,
+      "s3_H2_drop": 0.0007,
+      "fusion_H3_drop": 0.004,
+      "s3_H3_drop": 0.007,
+      "FAIL>0.10": false
+    },
+    {
+      "seed": 6,
+      "fusion_rule": "weighted",
+      "FPR_fusion": 0.0101,
+      "FPR_s3": 0.0096,
+      "clean_fusion": 0.9555,
+      "clean_s3": 0.9363,
+      "fusion_H0": 0.3515,
+      "s3_H0": 0.3555,
+      "fusion_H2": 0.3462,
+      "s3_H2": 0.3475,
+      "fusion_H3": 0.3472,
+      "s3_H3": 0.3405,
+      "fusion_H0_1kq": 0.19,
+      "fusion_H2_1kq": 0.2075,
+      "fusion_H3_1kq": 0.1925,
+      "fusion_H2_drop": 0.0053,
+      "s3_H2_drop": 0.008,
+      "fusion_H3_drop": 0.0043,
+      "s3_H3_drop": 0.015,
+      "FAIL>0.10": false
+    },
+    {
+      "seed": 7,
+      "fusion_rule": "logistic",
+      "FPR_fusion": 0.01,
+      "FPR_s3": 0.0093,
+      "clean_fusion": 0.9489,
+      "clean_s3": 0.9363,
+      "fusion_H0": 0.4351,
+      "s3_H0": 0.4627,
+      "fusion_H2": 0.3671,
+      "s3_H2": 0.3677,
+      "fusion_H3": 0.3538,
+      "s3_H3": 0.3501,
+      "fusion_H0_1kq": 0.1025,
+      "fusion_H2_1kq": 0.08,
+      "fusion_H3_1kq": 0.0775,
+      "fusion_H2_drop": 0.068,
+      "s3_H2_drop": 0.095,
+      "fusion_H3_drop": 0.0813,
+      "s3_H3_drop": 0.1126,
+      "FAIL>0.10": true
+    },
+    {
+      "seed": 8,
+      "fusion_rule": "weighted",
+      "FPR_fusion": 0.01,
+      "FPR_s3": 0.0098,
+      "clean_fusion": 0.9555,
+      "clean_s3": 0.9363,
+      "fusion_H0": 0.4162,
+      "s3_H0": 0.4434,
+      "fusion_H2": 0.3531,
+      "s3_H2": 0.3495,
+      "fusion_H3": 0.3372,
+      "s3_H3": 0.3329,
+      "fusion_H0_1kq": 0.13,
+      "fusion_H2_1kq": 0.0875,
+      "fusion_H3_1kq": 0.075,
+      "fusion_H2_drop": 0.0631,
+      "s3_H2_drop": 0.0939,
+      "fusion_H3_drop": 0.079,
+      "s3_H3_drop": 0.1105,
+      "FAIL>0.10": true
+    },
+    {
+      "seed": 9,
+      "fusion_rule": "weighted",
+      "FPR_fusion": 0.01,
+      "FPR_s3": 0.0069,
+      "clean_fusion": 0.9671,
+      "clean_s3": 0.9286,
+      "fusion_H0": 0.2715,
+      "s3_H0": 0.3525,
+      "fusion_H2": 0.3462,
+      "s3_H2": 0.3468,
+      "fusion_H3": 0.3475,
+      "s3_H3": 0.3399,
+      "fusion_H0_1kq": 0.0275,
+      "fusion_H2_1kq": 0.095,
+      "fusion_H3_1kq": 0.1875,
+      "fusion_H2_drop": -0.0747,
+      "s3_H2_drop": 0.0057,
+      "fusion_H3_drop": -0.076,
+      "s3_H3_drop": 0.0126,
+      "FAIL>0.10": false
+    }
+  ],
+  "aggregate": {
+    "clean_fusion": {
+      "mean": 0.956,
+      "std": 0.0067,
+      "min": 0.9489,
+      "max": 0.9671
+    },
+    "clean_s3": {
+      "mean": 0.9344,
+      "std": 0.0033,
+      "min": 0.9286,
+      "max": 0.9363
+    },
+    "FPR_fusion": {
+      "mean": 0.0099,
+      "std": 0.0002,
+      "min": 0.0096,
+      "max": 0.0101
+    },
+    "FPR_s3": {
+      "mean": 0.009,
+      "std": 0.0012,
+      "min": 0.0069,
+      "max": 0.0098
+    },
+    "fusion_H0": {
+      "mean": 0.3871,
+      "std": 0.0762,
+      "min": 0.2715,
+      "max": 0.461
+    },
+    "fusion_H2": {
+      "mean": 0.3738,
+      "std": 0.047,
+      "min": 0.3462,
+      "max": 0.4564
+    },
+    "fusion_H3": {
+      "mean": 0.3685,
+      "std": 0.0498,
+      "min": 0.3372,
+      "max": 0.457
+    },
+    "s3_H0": {
+      "mean": 0.4152,
+      "std": 0.0564,
+      "min": 0.3525,
+      "max": 0.4627
+    },
+    "s3_H2": {
+      "mean": 0.3745,
+      "std": 0.0491,
+      "min": 0.3468,
+      "max": 0.461
+    },
+    "s3_H3": {
+      "mean": 0.3636,
+      "std": 0.0513,
+      "min": 0.3329,
+      "max": 0.4547
+    },
+    "fusion_H2_drop": {
+      "mean": 0.0133,
+      "std": 0.0578,
+      "min": -0.0747,
+      "max": 0.068
+    },
+    "fusion_H3_drop": {
+      "mean": 0.0185,
+      "std": 0.0651,
+      "min": -0.076,
+      "max": 0.0813
+    },
+    "s3_H2_drop": {
+      "mean": 0.0407,
+      "std": 0.0492,
+      "min": 0.0007,
+      "max": 0.095
+    },
+    "s3_H3_drop": {
+      "mean": 0.0515,
+      "std": 0.0549,
+      "min": 0.007,
+      "max": 0.1126
+    },
+    "fusion_H0_1kq": {
+      "mean": 0.122,
+      "std": 0.0621,
+      "min": 0.0275,
+      "max": 0.19
+    },
+    "fusion_H2_1kq": {
+      "mean": 0.1315,
+      "std": 0.0609,
+      "min": 0.08,
+      "max": 0.2075
+    },
+    "fusion_H3_1kq": {
+      "mean": 0.144,
+      "std": 0.0619,
+      "min": 0.075,
+      "max": 0.1925
+    }
+  },
+  "FAILURE_criterion": "any attacker drop from clean>0.10 (here drop vs H0)",
+  "failures": [
+    {
+      "seed": 7
+    },
+    {
+      "seed": 8
+    }
+  ],
+  "FAILURE_any": true,
+  "functional_validity": {
+    "n_evasion_flows": 9434,
+    "zero_fwd_payload_share_overall": 0.477,
+    "changed_feature_dist": {
+      "Fwd Packet Length Mean": {
+        "median": 22.258,
+        "mean": 315.61,
+        "p10": 0.0,
+        "p90": 985.77
+      },
+      "Total Length of Fwd Packets": {
+        "median": 101.56,
+        "mean": 2295.354,
+        "p10": 0.0,
+        "p90": 5745.681
+      },
+      "Flow Duration": {
+        "median": 108132118.364,
+        "mean": 99321489.039,
+        "p10": 64418973.319,
+        "p90": 119999959.0
+      },
+      "Total Fwd Packets": {
+        "median": 6.0,
+        "mean": 13.673,
+        "p10": 3.0,
+        "p90": 9.0
+      },
+      "Total Backward Packets": {
+        "median": 5.0,
+        "mean": 12.031,
+        "p10": 0.0,
+        "p90": 7.0
+      }
+    },
+    "by_attack_type": {
+      "Bot": {
+        "n_evaders": 70,
+        "zero_fwd_payload_share": 0.343,
+        "flag_unable_to_carry": false
+      },
+      "DDoS": {
+        "n_evaders": 3541,
+        "zero_fwd_payload_share": 0.515,
+        "flag_unable_to_carry": false
+      },
+      "DoS GoldenEye": {
+        "n_evaders": 360,
+        "zero_fwd_payload_share": 0.369,
+        "flag_unable_to_carry": false
+      },
+      "DoS Hulk": {
+        "n_evaders": 4727,
+        "zero_fwd_payload_share": 0.496,
+        "flag_unable_to_carry": false
+      },
+      "DoS Slowhttptest": {
+        "n_evaders": 90,
+        "zero_fwd_payload_share": 0.389,
+        "flag_unable_to_carry": false
+      },
+      "DoS slowloris": {
+        "n_evaders": 135,
+        "zero_fwd_payload_share": 0.319,
+        "flag_unable_to_carry": false
+      },
+      "FTP-Patator": {
+        "n_evaders": 210,
+        "zero_fwd_payload_share": 0.214,
+        "flag_unable_to_carry": false
+      },
+      "Heartbleed": {
+        "n_evaders": 15,
+        "zero_fwd_payload_share": 0.533,
+        "flag_unable_to_carry": false
+      },
+      "Infiltration": {
+        "n_evaders": 24,
+        "zero_fwd_payload_share": 0.25,
+        "flag_unable_to_carry": false
+      },
+      "PortScan": {
+        "n_evaders": 47,
+        "zero_fwd_payload_share": 0.234,
+        "flag_unable_to_carry": false
+      },
+      "SSH-Patator": {
+        "n_evaders": 115,
+        "zero_fwd_payload_share": 0.026,
+        "flag_unable_to_carry": false
+      },
+      "Web Attack - Brute Force": {
+        "n_evaders": 50,
+        "zero_fwd_payload_share": 0.16,
+        "flag_unable_to_carry": false
+      },
+      "Web Attack - Sql Injection": {
+        "n_evaders": 25,
+        "zero_fwd_payload_share": 0.36,
+        "flag_unable_to_carry": false
+      },
+      "Web Attack - XSS": {
+        "n_evaders": 25,
+        "zero_fwd_payload_share": 0.24,
+        "flag_unable_to_carry": false
+      }
+    },
+    "types_evaded_only_by_noncarrying": []
+  },
+  "splits_opened": [
+    "benign_train",
+    "benign_val",
+    "fusion_val_attack",
+    "fusion_val_attack_meta",
+    "timing_train_attack"
+  ],
+  "free_disk_GB": 7.85
+}

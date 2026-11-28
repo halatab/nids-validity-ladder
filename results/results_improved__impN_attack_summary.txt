@@ -1,0 +1,72 @@
+{
+  "dataset": "2017",
+  "mode": "run",
+  "n": 3013,
+  "attack_target": "hardened_fusion",
+  "budget": "+300%",
+  "repair": "extended (Stage N)",
+  "clean_detect": {
+    "original_fusion": 0.5566,
+    "improved_undef_fusion": 0.9867,
+    "hardened_tree": 0.9452,
+    "hardened_fusion": 0.9569
+  },
+  "attackers": {
+    "H0": {
+      "validity_ext_rule_violations": 0,
+      "base_ordering_violations": 0,
+      "models": {
+        "original_fusion": {
+          "clean": 0.5566,
+          "attacked_detect": 0.0704,
+          "drop_from_clean": 0.4862
+        },
+        "improved_undef_fusion": {
+          "clean": 0.9867,
+          "attacked_detect": 0.3432,
+          "drop_from_clean": 0.6435
+        },
+        "hardened_tree": {
+          "clean": 0.9452,
+          "attacked_detect": 0.0,
+          "drop_from_clean": 0.9452
+        },
+        "hardened_fusion": {
+          "clean": 0.9569,
+          "attacked_detect": 0.0,
+          "drop_from_clean": 0.9569
+        }
+      },
+      "hardened_fusion_old_checker_detect": 0.9227,
+      "power_lost_vs_old_checker": -0.9227
+    },
+    "H2": {
+      "validity_ext_rule_violations": 0,
+      "base_ordering_violations": 0,
+      "models": {
+        "original_fusion": {
+          "clean": 0.5566,
+          "attacked_detect": 0.1752,
+          "drop_from_clean": 0.3813
+        },
+        "improved_undef_fusion": {
+          "clean": 0.9867,
+          "attacked_detect": 0.2473,
+          "drop_from_clean": 0.7395
+        },
+        "hardened_tree": {
+          "clean": 0.9452,
+          "attacked_detect": 0.0,
+          "drop_from_clean": 0.9452
+        },
+        "hardened_fusion": {
+          "clean": 0.9569,
+          "attacked_detect": 0.0,
+          "drop_from_clean": 0.9569
+        }
+      },
+      "hardened_fusion_old_checker_detect": 0.9107,
+      "power_lost_vs_old_checker": -0.9107
+    }
+  }
+}

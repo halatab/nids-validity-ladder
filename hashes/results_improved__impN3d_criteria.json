@@ -1,0 +1,19 @@
+{
+  "stage": "N3d",
+  "dataset": "2017",
+  "final_models": "N2 retrained hardened tree+fusion, seed 5 (selected on validation only)",
+  "model_selection_rule": "Among N2 seeds 5-9 (near-identical validation clean/FPR), seed 5 pre-committed: validation clean fusion ~0.953(2017)/0.999(2018), FPR<=1%, N3a constrained detection 1.000@200q. Selection used validation only.",
+  "attacker_budget": "+300% (budget=3.0), 200 queries",
+  "cma_seed": 123,
+  "primary_attacker": "functionally-constrained: ExtBuilder (extended validity) + RF type-classifier (P(orig type)>=0.5) + per-type 1-99pct envelope; H0 hillclimb, H2 DE(seed42), CMA-ES(seed123)",
+  "test_sampling": "attack_test stratified-sampled to 3000 rows at seed 42; benign FPR on first 100000 benign_test rows",
+  "CRITERIA": {
+    "C1_worstcase_detection_ge_0.90": "min over {H0,H2,CMA-ES} @200q of constrained detection of the fusion >= 0.90",
+    "C2_drop_from_clean_le_0.10": "clean_detection - worstcase_constrained_detection <= 0.10",
+    "C3_benign_FPR_le_0.011": "fusion FPR on benign_test <= 0.011",
+    "C4_no_type_below_0.50": "no attack type has worst-case constrained detection < 0.50, except types with < 50 test rows"
+  },
+  "secondary_non_criterion": "unconstrained N2 consistent attacker (H0,H2) detection on the same test rows (to show whether 2017 breaks without the functional constraint)",
+  "disclosure_prior_test_reads": "2017 TEST rows were read in earlier stages for: the earlier design models (Step6/7) and the seed-42 hardened models (impF). This is the FIRST test read for these N2 retrained seed-5 models.",
+  "commitment": "test rows read once; no re-run or retune after seeing the result."
+}

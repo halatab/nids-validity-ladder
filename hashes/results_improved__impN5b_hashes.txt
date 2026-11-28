@@ -1,0 +1,13 @@
+{
+  "impN5b_AE.parquet": "2677debad675e69de5471598fb525ef3ab33bf7594f0638a61472c87ccd6b53c",
+  "impN5b_s3_seed10.joblib": "bb272430d6398525b1ccf5b0af4a6ccf8989d5f0d9b4781bcaf3402c7750b5a6",
+  "impN5b_fusion_seed10.joblib": "d78e7bc3d98f6f0bc1a7499b3623a85855c007d2a7da0af70c8d60a3aac56754",
+  "impN5b_s3_seed11.joblib": "09b0529267545594dcde60b9f1020f270bb3e5ca80bd830ce40af95ca88850a8",
+  "impN5b_fusion_seed11.joblib": "d32559600c98a9ab6032b3d5b967ccdd32ac4ba2dbbc8df961056db71640c118",
+  "impN5b_s3_seed12.joblib": "110602c1e57ae70c86926f6b4bb92c2b65db1acabf429263bb9ffe29fb40723c",
+  "impN5b_fusion_seed12.joblib": "a2274a6a8e3358202ae71b7751f164c57eb5266848fd5d8a5f4f17a9c3c9ac7b",
+  "impN5b_s3_seed13.joblib": "6129025757c4e3f23633116f645e473b1e91acdf7b9f7955d9800d1f07f0de3d",
+  "impN5b_fusion_seed13.joblib": "63d8ef795c99d6368baf82537c50fa32a54c4f4b734e90bb4862fd51c3c98618",
+  "impN5b_s3_seed14.joblib": "8256319ec13e34044793f2caaadda3aa4488c3daa28dae0ff027ac39de324770",
+  "impN5b_fusion_seed14.joblib": "915715321b98682b88e8796f240951d0b5eddd09db186811a6c5922bdf9eacd0"
+}

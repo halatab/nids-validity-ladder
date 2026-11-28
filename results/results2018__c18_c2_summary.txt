@@ -1,0 +1,38 @@
+{
+  "mode": "run",
+  "fusion_rule": "logistic",
+  "cv_chosen_rule": "weighted",
+  "fusion_coef": [
+    1.1636,
+    -0.617,
+    12.7548
+  ],
+  "fusion_intercept": -7.265,
+  "fusion_threshold": 0.0022,
+  "orig_fusion_threshold": 0.2184,
+  "held_out_benign_FPR_fusion": 0.0091,
+  "held_out_benign_FPR_orig": 0.0102,
+  "thresholds": {
+    "fusion": 0.0022,
+    "S3aug": 0.0015,
+    "S2aug": 0.9796,
+    "KitNET": 0.9894,
+    "orig_fusion": 0.2184
+  },
+  "fusion_detection_by_condition": {
+    "A_original": 0.9997,
+    "B_level2_adaptive": 0.9965,
+    "C_fullrelaxed_ruleON_0": 0.9967,
+    "D_fullrelaxed_ruleON_300": 0.9965
+  },
+  "worst_condition": "B_level2_adaptive",
+  "worst_fusion_detection": 0.9965,
+  "VAL_primary_preview": {
+    "worst>=0.80": true,
+    "benign_FPR<=1.2%": true,
+    "noninferior_vs_S3aug(lb>-0.02)": true,
+    "beats_KitNET(lb>0)": true,
+    "beats_S2aug(lb>0)": true,
+    "beats_orig_fusion(lb>0)": true
+  }
+}

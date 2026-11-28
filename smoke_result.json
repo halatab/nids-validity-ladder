@@ -1,0 +1,36 @@
+{
+  "compile_errors": [],
+  "imports": {
+    "impV_validity": "ok",
+    "step6_checks": "ok",
+    "stageN": "ok",
+    "impR_relaxed": "ok",
+    "he_attackers": "ok",
+    "stageN4_common": "ok",
+    "stageN5_common": "ok",
+    "stageM": "ok",
+    "stageK1_eval": "ok",
+    "imp_common": "ok"
+  },
+  "compute": {
+    "knn_joint_plausibility": {
+      "ok": true,
+      "pass_frac": 0.94
+    },
+    "popoviciu_std_bound": {
+      "ok": true,
+      "value": 5.3452
+    },
+    "synth_moment_matcher": {
+      "ok": true,
+      "n": 8
+    },
+    "synth_flow_v2": {
+      "ok": true,
+      "ran": true,
+      "buildable_flag": false,
+      "n_packets": 0
+    }
+  },
+  "compiled_ok": 60
+}

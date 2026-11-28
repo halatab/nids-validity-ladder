@@ -1,0 +1,13 @@
+{
+  "impN2_A3.parquet": "324115bff322d503674da4dd46e172003e92b6a0dbdc9c3dcec718420bab9255",
+  "impN2_s3_seed5.joblib": "074a250a8da0db995b9da041b54e1bf5ad23ae7b85eb0b5182e55dd4eef97ac5",
+  "impN2_fusion_seed5.joblib": "7bfb8b4bc9734aac1e0399fc54d88782481c3d777b0631ed987b5c024378e2b1",
+  "impN2_s3_seed6.joblib": "c437e1753fc3306c7d0044af9963d5e5a3e2865afa64fdf8510b1cf420d817a2",
+  "impN2_fusion_seed6.joblib": "40103cb3c654c26150d517675a7d88ed5f0d88aaccf40e3c918947afa4bcb37c",
+  "impN2_s3_seed7.joblib": "093dc7d170a7a491396401a687db739d43199bff11e189441539c51e4d20fdfb",
+  "impN2_fusion_seed7.joblib": "86ddeeec9b3cb4da5ba6437008553783fb999b29142f5fbfb48ef4742870ecb1",
+  "impN2_s3_seed8.joblib": "2ac174342272223fd8ec5f5e7bb1c95720cf064b3fb6bbe5e12cfe8d57f74518",
+  "impN2_fusion_seed8.joblib": "9c2d66640ecaa3bdef77072ad288600304ef2281c6c7e0309bda4f829312d9d1",
+  "impN2_s3_seed9.joblib": "8e8c35b224bf1980312b5cd798dc47186b7127ec55f9b471c251c30c2f4aea66",
+  "impN2_fusion_seed9.joblib": "d6d9250da2bfadb20408bd68e3d16146062b390bdbcb206cbc0de1d0d487db0b"
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "CIC-IDS2017",
+  "mode": "run",
+  "extractor": "pip cicflowmeter (Python reimplementation) -- SECONDARY; Java CICFlowMeter-V3 pending",
+  "evasion_source": "impH_main_fusion_H0_hillclimb_q200.npy (relaxed hill-climb H0, rule-valid)",
+  "evasion_flows_aligned": 3013,
+  "control_flows_aligned": 3013,
+  "models": {
+    "improved_undef_fusion": {
+      "threshold": 0.1664,
+      "evasion_set": {
+        "clean_attack_detect_on_sim": 0.5642,
+        "sim_evaders": 1313,
+        "sim_evader_frac": 0.4358,
+        "stay_evasive_after_roundtrip": 1110,
+        "became_detected_after_roundtrip": 203,
+        "stay_evasive_frac": 0.8454
+      },
+      "control_original_flows": {
+        "detect_rate_sim": 0.9867,
+        "detect_rate_ext": 0.5712,
+        "agree_share": 0.5845
+      }
+    },
+    "original_fusion": {
+      "threshold": 0.9953,
+      "evasion_set": {
+        "clean_attack_detect_on_sim": 0.0256,
+        "sim_evaders": 2936,
+        "sim_evader_frac": 0.9744,
+        "stay_evasive_after_roundtrip": 224,
+        "became_detected_after_roundtrip": 2712,
+        "stay_evasive_frac": 0.0763
+      },
+      "control_original_flows": {
+        "detect_rate_sim": 0.5566,
+        "detect_rate_ext": 0.778,
+        "agree_share": 0.778
+      }
+    }
+  },
+  "free_disk_GB": 6.06,
+  "CAVEAT": "pip extractor; feature gaps mix synthesis + extractor-implementation difference. Control isolates the extractor artefact. Java-CFM rerun pending."
+}

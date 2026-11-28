@@ -1,0 +1,7 @@
+{
+  "impN2_A3_smoke.parquet": "9d587f45b8cfef31738c3e8e54bbeb570c5aa442b8bf6708f1f24ff081db4aa0",
+  "impN2_s3_seed5_smoke.joblib": "63db3cc7d20f3a30d83a5aa9d9a7e669c2879b4e7ffa2015f1cc1a4be0e270f4",
+  "impN2_fusion_seed5_smoke.joblib": "869465cc1d10ae142c8099790f5732f69f3e1933823ee0ddc71f9ff8529860bc",
+  "impN2_s3_seed6_smoke.joblib": "f105f89db256dacc93595d28037fbea990a83cfff9c63514a630036e2fb273e2",
+  "impN2_fusion_seed6_smoke.joblib": "2e50e821b81b7748dae716ea8ca43e89cf6bc063b2f58c1a3bea9c8e5f7d9cf9"
+}

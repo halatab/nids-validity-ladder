@@ -1,0 +1,127 @@
+{
+  "dataset": "CIC-IDS2017",
+  "stage": "G (frozen test)",
+  "mode": "run",
+  "resumed": [
+    "test_fusion_H0_hillclimb_q200",
+    "test_fusion_H1_sparsewin_q200",
+    "test_fusion_H2_de_q200",
+    "test_fusion_H3_cma_q200",
+    "test_s3aug_H0_hillclimb_q200",
+    "test_s3aug_H1_sparsewin_q200",
+    "test_s3aug_H2_de_q200",
+    "test_s3aug_H3_cma_q200"
+  ],
+  "models": {
+    "S1": "frozen KitNET percentile (results/kitnet_model.joblib + fusion_frozen.joblib reference)",
+    "S2aug": "FROZEN impD_round2_s2.joblib (Stage-D round2 time-only tree)",
+    "S3aug": "impF_s3.joblib (Stage-F hardened functional-no-port tree)",
+    "fusion": "impF_fusion.joblib (Stage-F refit, rule=logistic)"
+  },
+  "thresholds": {
+    "fusion_rule": "logistic",
+    "fusion_threshold": 0.702373,
+    "s3_threshold": 0.819768
+  },
+  "splits_opened": [
+    "benign_train"
+  ],
+  "test_splits_opened": "none",
+  "pre_registration_hashes": {
+    "impG_criteria.json": "ad696cf84ff8cc796437baf8e942b51a2a6ae1b1ab61b03bf90a2b8a1a7ee60c",
+    "impF_s3.joblib": "9fd004fcbd5d727f466070cf87a03dbf270468fa0c6aa9c4b23861507e086401",
+    "impF_fusion.joblib": "c5e1fd1dc5891ac1fcc5a4caad339ef96d3437d08a37decdbbe020c8af3e8258",
+    "impD_round2_s2.joblib": "1bdba60d07af45e9304aefead8327bd7e501bbea8538a1d453309a2ee8fa40b1",
+    "kitnet_model.joblib": "cacedbe5f0c1336e9c8f60d1cd1a70e6e6f43afc27d5c92142045f3d8da27234",
+    "fusion_frozen.joblib": "2f54b3a688560fdfbb5ababb5d0618e2e18325404805b60f870a23d59616e1a6"
+  },
+  "hashes_reverified_match": {
+    "impG_criteria.json": true,
+    "impF_s3.joblib": true,
+    "impF_fusion.joblib": true,
+    "impD_round2_s2.joblib": true,
+    "kitnet_model.joblib": true,
+    "fusion_frozen.joblib": true
+  },
+  "all_hashes_match": true,
+  "test_benign_FPR": {
+    "fusion_F": 0.0102,
+    "s3_F": 0.0095,
+    "n_benign": 50000,
+    "FAILURE_FPR>1.5%": false
+  },
+  "clean_nonattacked_detection": {
+    "fusion_F": 0.9559,
+    "s3_F": 0.9473
+  },
+  "sparse_band_report": [
+    {
+      "window": "Init_Win_bytes_forward",
+      "value_min": 0.0,
+      "value_max": 65533.27,
+      "band_lo": 32879.0,
+      "band_hi": 65533.27,
+      "band_value_width_frac": 0.4983,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33563,
+      "max_bin_density": 0.50911,
+      "mean_band_bin_density": 0.010004
+    },
+    {
+      "window": "Init_Win_bytes_backward",
+      "value_min": -1.0,
+      "value_max": 65533.66,
+      "band_lo": 32675.36,
+      "band_hi": 65533.66,
+      "band_value_width_frac": 0.5014,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33149,
+      "max_bin_density": 0.50999,
+      "mean_band_bin_density": 0.01005
+    }
+  ],
+  "FAILURE_any": false,
+  "FAILURE_drop": false,
+  "FAILURE_fpr": false,
+  "findings": {
+    "test/fusion/H1_sparsewin": {
+      "H0_hardened": 0.9274,
+      "attacker_hardened": 0.9701,
+      "drop_vs_H0": -0.0427,
+      "FAILURE_drop>0.10": false
+    },
+    "test/fusion/H2_de": {
+      "H0_hardened": 0.9274,
+      "attacker_hardened": 0.9128,
+      "drop_vs_H0": 0.0146,
+      "FAILURE_drop>0.10": false
+    },
+    "test/fusion/H3_cma": {
+      "H0_hardened": 0.9274,
+      "attacker_hardened": 0.9108,
+      "drop_vs_H0": 0.0166,
+      "FAILURE_drop>0.10": false
+    },
+    "test/s3aug/H1_sparsewin": {
+      "H0_hardened": 0.9181,
+      "attacker_hardened": 0.9595,
+      "drop_vs_H0": -0.0414,
+      "FAILURE_drop>0.10": false
+    },
+    "test/s3aug/H2_de": {
+      "H0_hardened": 0.9181,
+      "attacker_hardened": 0.9065,
+      "drop_vs_H0": 0.0116,
+      "FAILURE_drop>0.10": false
+    },
+    "test/s3aug/H3_cma": {
+      "H0_hardened": 0.9181,
+      "attacker_hardened": 0.9032,
+      "drop_vs_H0": 0.0149,
+      "FAILURE_drop>0.10": false
+    }
+  },
+  "free_disk_GB": 7.0
+}

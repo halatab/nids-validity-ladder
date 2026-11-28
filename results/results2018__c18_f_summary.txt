@@ -1,0 +1,163 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "mode": "run",
+  "resumed": [],
+  "A2": {
+    "aug0": 80000,
+    "DE_evasions_fusion": 2127,
+    "DE_evasions_s3": 1452,
+    "A2_total": 83579
+  },
+  "hardened_models": {
+    "s2": "FROZEN c18_c2_s2aug",
+    "s3": "c18_f_s3 (retrained on A2)",
+    "fusion_rule": "logistic",
+    "fusion_thr": 0.0021,
+    "s3_thr": 0.001718,
+    "fusion_coef": [
+      1.1171,
+      -0.6091,
+      12.8092
+    ]
+  },
+  "hashes": {
+    "c18_f_s3.joblib": "779c502de8e64a2b662cdeb0940d86915de58680228646a67608565af27b07d2",
+    "c18_f_fusion.joblib": "66b593ae41b870d8c89b1e7fcc717ff9d69c1dde131e83e16e2ce3f0e6656a5a",
+    "c18_f_A2.parquet": "c734eced12b6e2e10fdc6337a14327c4f52ae61426634079b1e97ea353db3d7c"
+  },
+  "held_out_benign_FPR": {
+    "fusion_F": 0.0094,
+    "s3_F": 0.0042
+  },
+  "clean_original_attack_detection": {
+    "fusion_F": 0.9983,
+    "s3_F": 0.9983,
+    "fusion_c2": 0.999,
+    "s3_c2": 0.9997
+  },
+  "sparse_band_report": [
+    {
+      "window": "Init_Win_bytes_forward",
+      "value_min": 0.0,
+      "value_max": 65533.27,
+      "band_lo": 32745.84,
+      "band_hi": 65533.27,
+      "band_value_width_frac": 0.5003,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33291,
+      "max_bin_density": 0.50906,
+      "mean_band_bin_density": 0.009976
+    },
+    {
+      "window": "Init_Win_bytes_backward",
+      "value_min": -1.0,
+      "value_max": 65533.66,
+      "band_lo": 32654.21,
+      "band_hi": 65533.66,
+      "band_value_width_frac": 0.5017,
+      "aug_mass_in_band": 0.25,
+      "aug_mass_below_band": 0.75,
+      "density_ratio_band_over_below": 0.33106,
+      "max_bin_density": 0.51001,
+      "mean_band_bin_density": 0.010048
+    }
+  ],
+  "attacker_H3": "separable CMA-ES (diag cov, lam=20), seed 123, rule ON, +300%, NOT used in training",
+  "FAILURE_any_drop>0.10": false,
+  "findings": {
+    "main/fusion/H1_sparsewin": {
+      "H0_hardened": 0.9954,
+      "attacker_hardened": 0.9997,
+      "drop_vs_H0": -0.0043,
+      "FAILURE_drop>0.10": false,
+      "StageE_old_model_det": 0.999
+    },
+    "main/fusion/H2_de": {
+      "H0_hardened": 0.9954,
+      "attacker_hardened": 0.9954,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false,
+      "StageE_old_model_det": 0.7878
+    },
+    "main/fusion/H3_cma": {
+      "H0_hardened": 0.9954,
+      "attacker_hardened": 0.9954,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false,
+      "StageE_old_model_det": null
+    },
+    "main/s3aug/H1_sparsewin": {
+      "H0_hardened": 0.9954,
+      "attacker_hardened": 1.0,
+      "drop_vs_H0": -0.0046,
+      "FAILURE_drop>0.10": false,
+      "StageE_old_model_det": 0.9997
+    },
+    "main/s3aug/H2_de": {
+      "H0_hardened": 0.9954,
+      "attacker_hardened": 0.9954,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false,
+      "StageE_old_model_det": 0.8534
+    },
+    "main/s3aug/H3_cma": {
+      "H0_hardened": 0.9954,
+      "attacker_hardened": 0.995,
+      "drop_vs_H0": 0.0004,
+      "FAILURE_drop>0.10": false,
+      "StageE_old_model_det": null
+    },
+    "deep/fusion/H2_de@1000": {
+      "H0@200_hardened": 0.993,
+      "H2_de@1000_hardened": 0.993,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false
+    },
+    "deep/fusion/H3_cma@1000": {
+      "H0@200_hardened": 0.993,
+      "H3_cma@1000_hardened": 0.9915,
+      "drop_vs_H0": 0.0015,
+      "FAILURE_drop>0.10": false
+    },
+    "deep/s3aug/H2_de@1000": {
+      "H0@200_hardened": 0.993,
+      "H2_de@1000_hardened": 0.993,
+      "drop_vs_H0": 0.0,
+      "FAILURE_drop>0.10": false
+    },
+    "deep/s3aug/H3_cma@1000": {
+      "H0@200_hardened": 0.993,
+      "H3_cma@1000_hardened": 0.9925,
+      "drop_vs_H0": 0.0005,
+      "FAILURE_drop>0.10": false
+    }
+  },
+  "stageE_side_by_side": {
+    "main_3000/fusion/H0_hillclimb": {
+      "fusion_det": 0.9937,
+      "s3_det": 0.995
+    },
+    "main_3000/fusion/H1_sparsewin": {
+      "fusion_det": 0.999,
+      "s3_det": 0.999
+    },
+    "main_3000/fusion/H2_de": {
+      "fusion_det": 0.7878,
+      "s3_det": 0.7858
+    },
+    "main_3000/s3aug/H0_hillclimb": {
+      "fusion_det": 0.9967,
+      "s3_det": 0.9964
+    },
+    "main_3000/s3aug/H1_sparsewin": {
+      "fusion_det": 0.9997,
+      "s3_det": 0.9997
+    },
+    "main_3000/s3aug/H2_de": {
+      "fusion_det": 0.9004,
+      "s3_det": 0.8534
+    }
+  },
+  "free_disk_GB": 6.6
+}

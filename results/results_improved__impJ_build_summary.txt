@@ -1,0 +1,319 @@
+{
+  "dataset": "2017",
+  "mode": "run",
+  "seed": 42,
+  "per_type_cap": 1500,
+  "flow_universe_rows": 3013,
+  "attackers": [
+    "H0",
+    "H2"
+  ],
+  "source_arrays": {
+    "H0": "impF_main_fusion_H0_hillclimb_q200.npy",
+    "H2": "impF_main_fusion_H2_de_q200.npy"
+  },
+  "flows_synthesised": {
+    "H0": 3013,
+    "H2": 3013
+  },
+  "per_type_counts": {
+    "H0": {
+      "DoS Hulk": 1218,
+      "DDoS": 902,
+      "PortScan": 639,
+      "DoS GoldenEye": 72,
+      "FTP-Patator": 42,
+      "DoS slowloris": 38,
+      "DoS Slowhttptest": 37,
+      "SSH-Patator": 23,
+      "Bot": 14,
+      "Web Attack - Brute Force": 10,
+      "Web Attack - XSS": 5,
+      "Web Attack - Sql Injection": 5,
+      "Infiltration": 5,
+      "Heartbleed": 3
+    },
+    "H2": {
+      "DoS Hulk": 1218,
+      "DDoS": 902,
+      "PortScan": 639,
+      "DoS GoldenEye": 72,
+      "FTP-Patator": 42,
+      "DoS slowloris": 38,
+      "DoS Slowhttptest": 37,
+      "SSH-Patator": 23,
+      "Bot": 14,
+      "Web Attack - Brute Force": 10,
+      "Web Attack - XSS": 5,
+      "Web Attack - Sql Injection": 5,
+      "Infiltration": 5,
+      "Heartbleed": 3
+    }
+  },
+  "pcaps": [
+    {
+      "pcap": "impJ_H0_FTP-Patator.pcap",
+      "attacker": "H0",
+      "label": "FTP-Patator",
+      "flows": 42,
+      "packets": 734,
+      "bytes": 65290
+    },
+    {
+      "pcap": "impJ_H0_SSH-Patator.pcap",
+      "attacker": "H0",
+      "label": "SSH-Patator",
+      "flows": 23,
+      "packets": 1212,
+      "bytes": 225157
+    },
+    {
+      "pcap": "impJ_H0_DoSslowloris.pcap",
+      "attacker": "H0",
+      "label": "DoS slowloris",
+      "flows": 38,
+      "packets": 326,
+      "bytes": 68955
+    },
+    {
+      "pcap": "impJ_H0_DoSSlowhttptest.pcap",
+      "attacker": "H0",
+      "label": "DoS Slowhttptest",
+      "flows": 37,
+      "packets": 260,
+      "bytes": 43007
+    },
+    {
+      "pcap": "impJ_H0_DoSHulk.pcap",
+      "attacker": "H0",
+      "label": "DoS Hulk",
+      "flows": 1218,
+      "packets": 14466,
+      "bytes": 14811786
+    },
+    {
+      "pcap": "impJ_H0_DoSGoldenEye.pcap",
+      "attacker": "H0",
+      "label": "DoS GoldenEye",
+      "flows": 72,
+      "packets": 655,
+      "bytes": 543864
+    },
+    {
+      "pcap": "impJ_H0_Heartbleed.pcap",
+      "attacker": "H0",
+      "label": "Heartbleed",
+      "flows": 3,
+      "packets": 10342,
+      "bytes": 17832389
+    },
+    {
+      "pcap": "impJ_H0_WebAttack-BruteForce.pcap",
+      "attacker": "H0",
+      "label": "Web Attack - Brute Force",
+      "flows": 10,
+      "packets": 38,
+      "bytes": 2684
+    },
+    {
+      "pcap": "impJ_H0_WebAttack-XSS.pcap",
+      "attacker": "H0",
+      "label": "Web Attack - XSS",
+      "flows": 5,
+      "packets": 20,
+      "bytes": 1424
+    },
+    {
+      "pcap": "impJ_H0_WebAttack-SqlInjection.pcap",
+      "attacker": "H0",
+      "label": "Web Attack - Sql Injection",
+      "flows": 5,
+      "packets": 16,
+      "bytes": 4961
+    },
+    {
+      "pcap": "impJ_H0_Infiltration.pcap",
+      "attacker": "H0",
+      "label": "Infiltration",
+      "flows": 5,
+      "packets": 17481,
+      "bytes": 5215367
+    },
+    {
+      "pcap": "impJ_H0_Bot.pcap",
+      "attacker": "H0",
+      "label": "Bot",
+      "flows": 14,
+      "packets": 65,
+      "bytes": 7980
+    },
+    {
+      "pcap": "impJ_H0_PortScan.pcap",
+      "attacker": "H0",
+      "label": "PortScan",
+      "flows": 639,
+      "packets": 1307,
+      "bytes": 97033
+    },
+    {
+      "pcap": "impJ_H0_DDoS.pcap",
+      "attacker": "H0",
+      "label": "DDoS",
+      "flows": 902,
+      "packets": 7032,
+      "bytes": 7404583
+    },
+    {
+      "pcap": "impJ_H2_FTP-Patator.pcap",
+      "attacker": "H2",
+      "label": "FTP-Patator",
+      "flows": 42,
+      "packets": 734,
+      "bytes": 71680
+    },
+    {
+      "pcap": "impJ_H2_SSH-Patator.pcap",
+      "attacker": "H2",
+      "label": "SSH-Patator",
+      "flows": 23,
+      "packets": 1212,
+      "bytes": 252663
+    },
+    {
+      "pcap": "impJ_H2_DoSslowloris.pcap",
+      "attacker": "H2",
+      "label": "DoS slowloris",
+      "flows": 38,
+      "packets": 326,
+      "bytes": 92723
+    },
+    {
+      "pcap": "impJ_H2_DoSSlowhttptest.pcap",
+      "attacker": "H2",
+      "label": "DoS Slowhttptest",
+      "flows": 37,
+      "packets": 260,
+      "bytes": 44607
+    },
+    {
+      "pcap": "impJ_H2_DoSHulk.pcap",
+      "attacker": "H2",
+      "label": "DoS Hulk",
+      "flows": 1218,
+      "packets": 14466,
+      "bytes": 17527266
+    },
+    {
+      "pcap": "impJ_H2_DoSGoldenEye.pcap",
+      "attacker": "H2",
+      "label": "DoS GoldenEye",
+      "flows": 72,
+      "packets": 655,
+      "bytes": 640191
+    },
+    {
+      "pcap": "impJ_H2_Heartbleed.pcap",
+      "attacker": "H2",
+      "label": "Heartbleed",
+      "flows": 3,
+      "packets": 10342,
+      "bytes": 23814652
+    },
+    {
+      "pcap": "impJ_H2_WebAttack-BruteForce.pcap",
+      "attacker": "H2",
+      "label": "Web Attack - Brute Force",
+      "flows": 10,
+      "packets": 38,
+      "bytes": 2684
+    },
+    {
+      "pcap": "impJ_H2_WebAttack-XSS.pcap",
+      "attacker": "H2",
+      "label": "Web Attack - XSS",
+      "flows": 5,
+      "packets": 20,
+      "bytes": 1424
+    },
+    {
+      "pcap": "impJ_H2_WebAttack-SqlInjection.pcap",
+      "attacker": "H2",
+      "label": "Web Attack - Sql Injection",
+      "flows": 5,
+      "packets": 16,
+      "bytes": 8021
+    },
+    {
+      "pcap": "impJ_H2_Infiltration.pcap",
+      "attacker": "H2",
+      "label": "Infiltration",
+      "flows": 5,
+      "packets": 17481,
+      "bytes": 6838915
+    },
+    {
+      "pcap": "impJ_H2_Bot.pcap",
+      "attacker": "H2",
+      "label": "Bot",
+      "flows": 14,
+      "packets": 65,
+      "bytes": 7515
+    },
+    {
+      "pcap": "impJ_H2_PortScan.pcap",
+      "attacker": "H2",
+      "label": "PortScan",
+      "flows": 639,
+      "packets": 1307,
+      "bytes": 98199
+    },
+    {
+      "pcap": "impJ_H2_DDoS.pcap",
+      "attacker": "H2",
+      "label": "DDoS",
+      "flows": 902,
+      "packets": 7032,
+      "bytes": 8633375
+    }
+  ],
+  "pcap_dir": "results_improved\\impJ_pcaps",
+  "total_packets": 107908,
+  "total_pcap_bytes": 104358395,
+  "packet_cap_hits": 0,
+  "max_pkts_per_flow": 20000,
+  "realisability": {
+    "realised_exact": [
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Destination Port",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "Total Length of Fwd/Bwd Packets (sum of synthesised payloads)",
+      "Fwd/Bwd Packet Length Mean (= total/count by construction)",
+      "Subflow Fwd/Bwd Packets & Bytes (single subflow = totals)"
+    ],
+    "realised_approx": [
+      "Flow Duration (span forced to match; interior spacing approximate)",
+      "Flow/Fwd/Bwd IAT Mean (packets spaced at the mean; Std/Max/Min not matched)",
+      "Packet Length Max/Min/Std/Variance (payloads near-equal, so spread understated)",
+      "Fwd/Bwd Header Length (fixed 20-byte TCP header, no options)",
+      "SYN/FIN/PSH/ACK flag counts (set by handshake/data/teardown pattern, not matched to source)",
+      "Flow Bytes/s, Flow/Fwd/Bwd Packets/s, Average/Avg Segment Size, Down/Up Ratio (derived)"
+    ],
+    "not_realisable": [
+      "RST/URG/CWE/ECE flag counts & Fwd/Bwd PSH/URG Flags (not emitted)",
+      "min_seg_size_forward (depends on TCP option layout we do not vary)",
+      "Active/Idle Mean/Std/Max/Min (no activity-gap model)",
+      "Fwd/Bwd Avg Bytes/Bulk, Packets/Bulk, Bulk Rate (no bulk model)",
+      "act_data_pkt_fwd (follows from payload placement, not controlled)"
+    ],
+    "notes": "CIC time fields are microseconds; converted to seconds for pcap timestamps. Payload sizes are whole bytes; packets capped per flow only if over max_pkts."
+  },
+  "manifest": "impJ_manifest.parquet",
+  "sim_feature_arrays": {
+    "H0": "impJ_sim_H0.npy",
+    "H2": "impJ_sim_H2.npy"
+  },
+  "J3_J6_status": "deferred: awaiting CICFlowMeter extractor choice",
+  "free_disk_GB": 3.93
+}

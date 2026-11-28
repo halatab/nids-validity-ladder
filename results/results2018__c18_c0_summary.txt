@@ -1,0 +1,41 @@
+{
+  "n_features": 77,
+  "n_modifiable": 43,
+  "n_functional": 34,
+  "n_s2": 20,
+  "n_s3b": 33,
+  "checker_tol": {
+    "neg_tol": 0.0,
+    "rel": 0.001,
+    "abs": 1000.0
+  },
+  "checker_report": {
+    "rows": 1582215,
+    "chosen_rel": 0.001,
+    "abs_tol": 1000.0,
+    "benign_pass_share": 0.999938,
+    "benign_rejection_share": 6.2e-05,
+    "strict_violations": {
+      "any_negative": 9,
+      "fwd_len_max_below_min": 0,
+      "bwd_len_max_below_min": 0,
+      "pkt_len_max_below_min": 0,
+      "idle_max_below_min": 0,
+      "active_max_below_min": 0
+    }
+  },
+  "window_rule": {
+    "benign_train": {
+      "tcp_pkts_flows": 2230963,
+      "win_minus1": 0,
+      "rejection_share": 0.0
+    },
+    "benign_val": {
+      "tcp_pkts_flows": 742483,
+      "win_minus1": 0,
+      "rejection_share": 0.0
+    }
+  },
+  "window_rule_worst_rejection": 0.0,
+  "label_is_attack_violations": 0
+}

@@ -1,0 +1,229 @@
+{
+  "dataset": "2018",
+  "mode": "run",
+  "seed": 42,
+  "per_type_cap": 1500,
+  "flow_universe_rows": 3021,
+  "attackers": [
+    "H0",
+    "H2"
+  ],
+  "source_arrays": {
+    "H0": "c18_f_main_fusion_H0_hillclimb_q200.npy",
+    "H2": "c18_f_main_fusion_H2_de_q200.npy"
+  },
+  "flows_synthesised": {
+    "H0": 3021,
+    "H2": 3021
+  },
+  "per_type_counts": {
+    "H0": {
+      "DoS attacks-Hulk": 1497,
+      "SSH-Bruteforce": 970,
+      "DoS attacks-GoldenEye": 427,
+      "DoS attacks-Slowloris": 102,
+      "FTP-BruteForce": 5,
+      "DoS attacks-SlowHTTPTest": 5,
+      "Brute Force -Web": 5,
+      "Brute Force -XSS": 5,
+      "SQL Injection": 5
+    },
+    "H2": {
+      "DoS attacks-Hulk": 1497,
+      "SSH-Bruteforce": 970,
+      "DoS attacks-GoldenEye": 427,
+      "DoS attacks-Slowloris": 102,
+      "FTP-BruteForce": 5,
+      "DoS attacks-SlowHTTPTest": 5,
+      "Brute Force -Web": 5,
+      "Brute Force -XSS": 5,
+      "SQL Injection": 5
+    }
+  },
+  "pcaps": [
+    {
+      "pcap": "c18_j_H0_FTP-BruteForce.pcap",
+      "attacker": "H0",
+      "label": "FTP-BruteForce",
+      "flows": 5,
+      "packets": 10,
+      "bytes": 724
+    },
+    {
+      "pcap": "c18_j_H0_SSH-Bruteforce.pcap",
+      "attacker": "H0",
+      "label": "SSH-Bruteforce",
+      "flows": 970,
+      "packets": 42376,
+      "bytes": 8947669
+    },
+    {
+      "pcap": "c18_j_H0_DoSattacks-GoldenEye.pcap",
+      "attacker": "H0",
+      "label": "DoS attacks-GoldenEye",
+      "flows": 427,
+      "packets": 2563,
+      "bytes": 638351
+    },
+    {
+      "pcap": "c18_j_H0_DoSattacks-Slowloris.pcap",
+      "attacker": "H0",
+      "label": "DoS attacks-Slowloris",
+      "flows": 102,
+      "packets": 1088,
+      "bytes": 247364
+    },
+    {
+      "pcap": "c18_j_H0_DoSattacks-SlowHTTPTest.pcap",
+      "attacker": "H0",
+      "label": "DoS attacks-SlowHTTPTest",
+      "flows": 5,
+      "packets": 10,
+      "bytes": 724
+    },
+    {
+      "pcap": "c18_j_H0_DoSattacks-Hulk.pcap",
+      "attacker": "H0",
+      "label": "DoS attacks-Hulk",
+      "flows": 1497,
+      "packets": 5023,
+      "bytes": 723833
+    },
+    {
+      "pcap": "c18_j_H0_BruteForce-Web.pcap",
+      "attacker": "H0",
+      "label": "Brute Force -Web",
+      "flows": 5,
+      "packets": 292,
+      "bytes": 165238
+    },
+    {
+      "pcap": "c18_j_H0_BruteForce-XSS.pcap",
+      "attacker": "H0",
+      "label": "Brute Force -XSS",
+      "flows": 5,
+      "packets": 14,
+      "bytes": 1004
+    },
+    {
+      "pcap": "c18_j_H0_SQLInjection.pcap",
+      "attacker": "H0",
+      "label": "SQL Injection",
+      "flows": 5,
+      "packets": 28,
+      "bytes": 9896
+    },
+    {
+      "pcap": "c18_j_H2_FTP-BruteForce.pcap",
+      "attacker": "H2",
+      "label": "FTP-BruteForce",
+      "flows": 5,
+      "packets": 10,
+      "bytes": 724
+    },
+    {
+      "pcap": "c18_j_H2_SSH-Bruteforce.pcap",
+      "attacker": "H2",
+      "label": "SSH-Bruteforce",
+      "flows": 970,
+      "packets": 42376,
+      "bytes": 9220611
+    },
+    {
+      "pcap": "c18_j_H2_DoSattacks-GoldenEye.pcap",
+      "attacker": "H2",
+      "label": "DoS attacks-GoldenEye",
+      "flows": 427,
+      "packets": 2563,
+      "bytes": 710771
+    },
+    {
+      "pcap": "c18_j_H2_DoSattacks-Slowloris.pcap",
+      "attacker": "H2",
+      "label": "DoS attacks-Slowloris",
+      "flows": 102,
+      "packets": 1088,
+      "bytes": 270481
+    },
+    {
+      "pcap": "c18_j_H2_DoSattacks-SlowHTTPTest.pcap",
+      "attacker": "H2",
+      "label": "DoS attacks-SlowHTTPTest",
+      "flows": 5,
+      "packets": 10,
+      "bytes": 724
+    },
+    {
+      "pcap": "c18_j_H2_DoSattacks-Hulk.pcap",
+      "attacker": "H2",
+      "label": "DoS attacks-Hulk",
+      "flows": 1497,
+      "packets": 5023,
+      "bytes": 776375
+    },
+    {
+      "pcap": "c18_j_H2_BruteForce-Web.pcap",
+      "attacker": "H2",
+      "label": "Brute Force -Web",
+      "flows": 5,
+      "packets": 292,
+      "bytes": 208422
+    },
+    {
+      "pcap": "c18_j_H2_BruteForce-XSS.pcap",
+      "attacker": "H2",
+      "label": "Brute Force -XSS",
+      "flows": 5,
+      "packets": 14,
+      "bytes": 1004
+    },
+    {
+      "pcap": "c18_j_H2_SQLInjection.pcap",
+      "attacker": "H2",
+      "label": "SQL Injection",
+      "flows": 5,
+      "packets": 28,
+      "bytes": 7677
+    }
+  ],
+  "pcap_dir": "results2018\\c18_j_pcaps",
+  "total_packets": 102808,
+  "total_pcap_bytes": 21931592,
+  "packet_cap_hits": 0,
+  "max_pkts_per_flow": 20000,
+  "realisability": {
+    "realised_exact": [
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Destination Port",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "Total Length of Fwd/Bwd Packets (sum of synthesised payloads)",
+      "Fwd/Bwd Packet Length Mean (= total/count by construction)",
+      "Subflow Fwd/Bwd Packets & Bytes (single subflow = totals)"
+    ],
+    "realised_approx": [
+      "Flow Duration (span forced to match; interior spacing approximate)",
+      "Flow/Fwd/Bwd IAT Mean (packets spaced at the mean; Std/Max/Min not matched)",
+      "Packet Length Max/Min/Std/Variance (payloads near-equal, so spread understated)",
+      "Fwd/Bwd Header Length (fixed 20-byte TCP header, no options)",
+      "SYN/FIN/PSH/ACK flag counts (set by handshake/data/teardown pattern, not matched to source)",
+      "Flow Bytes/s, Flow/Fwd/Bwd Packets/s, Average/Avg Segment Size, Down/Up Ratio (derived)"
+    ],
+    "not_realisable": [
+      "RST/URG/CWE/ECE flag counts & Fwd/Bwd PSH/URG Flags (not emitted)",
+      "min_seg_size_forward (depends on TCP option layout we do not vary)",
+      "Active/Idle Mean/Std/Max/Min (no activity-gap model)",
+      "Fwd/Bwd Avg Bytes/Bulk, Packets/Bulk, Bulk Rate (no bulk model)",
+      "act_data_pkt_fwd (follows from payload placement, not controlled)"
+    ],
+    "notes": "CIC time fields are microseconds; converted to seconds for pcap timestamps. Payload sizes are whole bytes; packets capped per flow only if over max_pkts."
+  },
+  "manifest": "c18_j_manifest.parquet",
+  "sim_feature_arrays": {
+    "H0": "c18_j_sim_H0.npy",
+    "H2": "c18_j_sim_H2.npy"
+  },
+  "J3_J6_status": "deferred: awaiting CICFlowMeter extractor choice",
+  "free_disk_GB": 3.9
+}

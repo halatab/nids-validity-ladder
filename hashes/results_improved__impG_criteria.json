@@ -1,0 +1,45 @@
+{
+  "stage": "G",
+  "dataset": "CIC-IDS2017",
+  "mode": "run",
+  "role": "pre-registered final test (frozen)",
+  "written_before_any_test_read": true,
+  "timestamp": "2026-11-22T00:14:41",
+  "models": {
+    "S1": "frozen KitNET percentile (results/kitnet_model.joblib + fusion_frozen.joblib reference)",
+    "S2aug": "FROZEN impD_round2_s2.joblib (Stage-D round2 time-only tree)",
+    "S3aug": "impF_s3.joblib (Stage-F hardened functional-no-port tree)",
+    "fusion": "impF_fusion.joblib (Stage-F refit, rule=logistic)"
+  },
+  "thresholds": {
+    "fusion_rule": "logistic",
+    "fusion_threshold": 0.702373,
+    "s3_threshold": 0.819768
+  },
+  "attackers": {
+    "H0_hillclimb": "Gaussian hill-climb (impR.search), 200 q/row, rule on, seed 42",
+    "H1_sparsewin": "sparse-window hill-climb (SparseWindowRuleBuilder), 200 q/row, rule on, seed 42",
+    "H2_de": "differential evolution (rand/1/bin, NP20 F0.6 CR0.9), 200 q/row, rule on, seed 42",
+    "H3_cma": "separable CMA-ES (diag cov, lam20), 200 q/row, rule on, seed 123",
+    "budget": "+300% byte-count",
+    "queries_per_row": 200
+  },
+  "sample": {
+    "source": "splits/attack_test.parquet",
+    "stratified_by": "Label",
+    "up_to": 3000,
+    "seed": 42,
+    "targets": [
+      "fusion",
+      "s3aug"
+    ]
+  },
+  "benign_FPR": {
+    "source": "splits/benign_test.parquet",
+    "up_to": 50000
+  },
+  "failure_rule": "FAIL if any attacker detection drop > 0.10 vs the SAME models' H0 hill-climb, OR benign FPR on test benign rows > 1.5%",
+  "no_retraining": true,
+  "no_threshold_change": true,
+  "no_attacker_tuning": true
+}

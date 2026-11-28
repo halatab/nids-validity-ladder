@@ -1,0 +1,571 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "mode": "run",
+  "n_rows": 3021,
+  "eval_seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "attacker": "packet-realisable vs full relaxed; H0 200q + H2 DE 200q; rule on; +300%",
+  "frozen_dropped_feats": 27,
+  "free_modifiable_feats": 16,
+  "detection_note": "higher detection = weaker attack. attack_power_lost = detect_realisable - detect_full.",
+  "records": [
+    {
+      "target": "c_hardened_fusion",
+      "attacker": "H0",
+      "clean_detect": 0.9983,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_fusion",
+      "attacker": "H2",
+      "clean_detect": 0.9983,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_s3",
+      "attacker": "H0",
+      "clean_detect": 0.9983,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "c_hardened_s3",
+      "attacker": "H2",
+      "clean_detect": 0.9983,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s5",
+      "attacker": "H0",
+      "clean_detect": 0.999,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s5",
+      "attacker": "H2",
+      "clean_detect": 0.999,
+      "detect_full": 0.9957,
+      "detect_full_CI": [
+        0.9934,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": -0.0003,
+      "paired_diff_CI": [
+        -0.001,
+        0.0
+      ],
+      "attack_power_lost": -0.0003,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s5",
+      "attacker": "H0",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s5",
+      "attacker": "H2",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s6",
+      "attacker": "H0",
+      "clean_detect": 0.999,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s6",
+      "attacker": "H2",
+      "clean_detect": 0.999,
+      "detect_full": 0.9964,
+      "detect_full_CI": [
+        0.9944,
+        0.9983
+      ],
+      "detect_realisable": 0.9964,
+      "detect_real_CI": [
+        0.9944,
+        0.9983
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s6",
+      "attacker": "H0",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s6",
+      "attacker": "H2",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s7",
+      "attacker": "H0",
+      "clean_detect": 0.999,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s7",
+      "attacker": "H2",
+      "clean_detect": 0.999,
+      "detect_full": 0.9957,
+      "detect_full_CI": [
+        0.9934,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": -0.0003,
+      "paired_diff_CI": [
+        -0.001,
+        0.0
+      ],
+      "attack_power_lost": -0.0003,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s7",
+      "attacker": "H0",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s7",
+      "attacker": "H2",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s8",
+      "attacker": "H0",
+      "clean_detect": 0.999,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s8",
+      "attacker": "H2",
+      "clean_detect": 0.999,
+      "detect_full": 0.9957,
+      "detect_full_CI": [
+        0.9934,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": -0.0003,
+      "paired_diff_CI": [
+        -0.001,
+        0.0
+      ],
+      "attack_power_lost": -0.0003,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s8",
+      "attacker": "H0",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s8",
+      "attacker": "H2",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s9",
+      "attacker": "H0",
+      "clean_detect": 0.999,
+      "detect_full": 0.9954,
+      "detect_full_CI": [
+        0.993,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_fusion_s9",
+      "attacker": "H2",
+      "clean_detect": 0.999,
+      "detect_full": 0.9957,
+      "detect_full_CI": [
+        0.9934,
+        0.9977
+      ],
+      "detect_realisable": 0.9954,
+      "detect_real_CI": [
+        0.993,
+        0.9977
+      ],
+      "paired_diff_real_minus_full": -0.0003,
+      "paired_diff_CI": [
+        -0.001,
+        0.0
+      ],
+      "attack_power_lost": -0.0003,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s9",
+      "attacker": "H0",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    },
+    {
+      "target": "d_optB_s3_s9",
+      "attacker": "H2",
+      "clean_detect": 0.9997,
+      "detect_full": 0.9967,
+      "detect_full_CI": [
+        0.9947,
+        0.9987
+      ],
+      "detect_realisable": 0.9967,
+      "detect_real_CI": [
+        0.9947,
+        0.9987
+      ],
+      "paired_diff_real_minus_full": 0.0,
+      "paired_diff_CI": [
+        0.0,
+        0.0
+      ],
+      "attack_power_lost": 0.0,
+      "validity_pass_full": 1.0,
+      "validity_pass_realisable": 1.0
+    }
+  ],
+  "free_disk_GB": 2.64
+}

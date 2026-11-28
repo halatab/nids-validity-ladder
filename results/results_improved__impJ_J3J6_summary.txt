@@ -1,0 +1,316 @@
+{
+  "dataset": "2017",
+  "mode": "run",
+  "extractor": "pip cicflowmeter (Python reimplementation)",
+  "EXTRACTOR_CAVEAT": "NOT the Java CICFlowMeter-V3 that generated the dataset; feature gaps mix synthesis error AND extractor-implementation difference. The control (original unmodified flows) isolates the extractor/synthesis artefact.",
+  "tolerance": {
+    "within_tol_rule": "|ext-sim| <= 0.10*|sim| + 1.0",
+    "rel_tol": 0.1,
+    "abs_floor": 1.0
+  },
+  "time_unit_fix": "cfm time fields (duration, all IAT) multiplied by 1e6 (cfm seconds -> dataset microseconds)",
+  "feature_groups": {
+    "a_detector_trees (S2 timing + S3 functional)": [
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Flow Packets/s",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Total",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Fwd PSH Flags",
+      "Bwd PSH Flags",
+      "Fwd URG Flags",
+      "Bwd URG Flags",
+      "Fwd Header Length",
+      "Bwd Header Length",
+      "FIN Flag Count",
+      "SYN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "URG Flag Count",
+      "CWE Flag Count",
+      "ECE Flag Count",
+      "Down/Up Ratio",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate",
+      "Subflow Fwd Packets",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "act_data_pkt_fwd",
+      "min_seg_size_forward",
+      "Active Mean",
+      "Active Std",
+      "Idle Mean",
+      "Idle Std"
+    ],
+    "b_attacker_modified (windows/bytes/packets/IATs)": [
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Total",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Subflow Fwd Packets",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward"
+    ],
+    "c_remaining": [
+      "Destination Port",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std",
+      "Bwd Packet Length Max",
+      "Bwd Packet Length Min",
+      "Bwd Packet Length Mean",
+      "Bwd Packet Length Std",
+      "Flow Bytes/s",
+      "Fwd Packets/s",
+      "Bwd Packets/s",
+      "Min Packet Length",
+      "Max Packet Length",
+      "Packet Length Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "Average Packet Size",
+      "Avg Fwd Segment Size",
+      "Avg Bwd Segment Size",
+      "Active Max",
+      "Active Min",
+      "Idle Max",
+      "Idle Min"
+    ],
+    "NOTE_kitnet": "KitNET consumes ALL 77 features (net.execute on full row); its extractor sensitivity is the 'all77' row + J5 KitNET detection."
+  },
+  "flows_aligned": {
+    "H0": 3013,
+    "H2": 3013,
+    "control": 3013
+  },
+  "flow_splits_by_cfm": {
+    "H0": 1,
+    "H2": 2,
+    "control": 3
+  },
+  "J4_per_feature_grouped": {
+    "H0": {
+      "n_flows": 3013,
+      "groups": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.2,
+          "corr_median": 0.3754,
+          "within_tol_share_mean": 0.5609
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.6667,
+          "corr_median": 0.3794,
+          "within_tol_share_mean": 0.4559
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.9905,
+          "corr_median": 0.0199,
+          "within_tol_share_mean": 0.2852
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.898,
+          "corr_median": 0.2092,
+          "within_tol_share_mean": 0.475
+        }
+      }
+    },
+    "H2": {
+      "n_flows": 3013,
+      "groups": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.2286,
+          "corr_median": 0.3937,
+          "within_tol_share_mean": 0.5558
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.8842,
+          "corr_median": 0.3613,
+          "within_tol_share_mean": 0.4276
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.9966,
+          "corr_median": -0.0017,
+          "within_tol_share_mean": 0.2695
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.8907,
+          "corr_median": 0.1122,
+          "within_tol_share_mean": 0.4666
+        }
+      }
+    },
+    "control": {
+      "n_flows": 3013,
+      "groups": {
+        "a_detector_trees": {
+          "n_features": 53,
+          "rel_err_median": 0.0279,
+          "corr_median": 0.9452,
+          "within_tol_share_mean": 0.6213
+        },
+        "b_attacker_modified": {
+          "n_features": 24,
+          "rel_err_median": 0.2,
+          "corr_median": 0.9703,
+          "within_tol_share_mean": 0.5601
+        },
+        "c_remaining": {
+          "n_features": 24,
+          "rel_err_median": 0.2586,
+          "corr_median": 0.9231,
+          "within_tol_share_mean": 0.3867
+        },
+        "all77": {
+          "n_features": 77,
+          "rel_err_median": 0.0872,
+          "corr_median": 0.9452,
+          "within_tol_share_mean": 0.5482
+        }
+      }
+    }
+  },
+  "J5_detection_sim_vs_ext": {
+    "H0": {
+      "n_flows": 3013,
+      "kitnet": {
+        "sim_detect_rate": 0.0236,
+        "ext_detect_rate": 0.9983,
+        "agree_share": 0.0252
+      },
+      "timing_tree": {
+        "sim_detect_rate": 0.0,
+        "ext_detect_rate": 0.2356,
+        "agree_share": 0.7644
+      },
+      "hardened_tree": {
+        "sim_detect_rate": 0.913,
+        "ext_detect_rate": 0.541,
+        "agree_share": 0.6279
+      },
+      "fusion": {
+        "sim_detect_rate": 0.9227,
+        "ext_detect_rate": 0.5762,
+        "agree_share": 0.6435
+      },
+      "fusion_evasion": {
+        "sim_evasive_flows": 233,
+        "stay_evasive_after_extract": 218,
+        "become_detected_after_extract": 15,
+        "stay_evasive_frac": 0.9356
+      }
+    },
+    "H2": {
+      "n_flows": 3013,
+      "kitnet": {
+        "sim_detect_rate": 0.9525,
+        "ext_detect_rate": 0.9987,
+        "agree_share": 0.9519
+      },
+      "timing_tree": {
+        "sim_detect_rate": 0.0003,
+        "ext_detect_rate": 0.2456,
+        "agree_share": 0.7541
+      },
+      "hardened_tree": {
+        "sim_detect_rate": 0.9001,
+        "ext_detect_rate": 0.541,
+        "agree_share": 0.6409
+      },
+      "fusion": {
+        "sim_detect_rate": 0.9107,
+        "ext_detect_rate": 0.5655,
+        "agree_share": 0.6442
+      },
+      "fusion_evasion": {
+        "sim_evasive_flows": 269,
+        "stay_evasive_after_extract": 253,
+        "become_detected_after_extract": 16,
+        "stay_evasive_frac": 0.9405
+      }
+    },
+    "control": {
+      "n_flows": 3013,
+      "kitnet": {
+        "sim_detect_rate": 0.5403,
+        "ext_detect_rate": 0.9934,
+        "agree_share": 0.547
+      },
+      "timing_tree": {
+        "sim_detect_rate": 0.9565,
+        "ext_detect_rate": 0.3847,
+        "agree_share": 0.3976
+      },
+      "hardened_tree": {
+        "sim_detect_rate": 0.9452,
+        "ext_detect_rate": 0.541,
+        "agree_share": 0.5958
+      },
+      "fusion": {
+        "sim_detect_rate": 0.9569,
+        "ext_detect_rate": 0.5702,
+        "agree_share": 0.6114
+      },
+      "fusion_evasion": {
+        "sim_evasive_flows": 130,
+        "stay_evasive_after_extract": 127,
+        "become_detected_after_extract": 3,
+        "stay_evasive_frac": 0.9769
+      }
+    }
+  },
+  "per_feature_tables": {
+    "H0": "impJ_J4_featurewise_H0.csv",
+    "H2": "impJ_J4_featurewise_H2.csv",
+    "control": "impJ_J4_featurewise_control.csv"
+  },
+  "free_disk_GB": 3.63
+}

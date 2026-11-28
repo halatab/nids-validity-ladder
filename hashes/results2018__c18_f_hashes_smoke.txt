@@ -1,0 +1,5 @@
+{
+  "c18_f_s3_smoke.joblib": "9e94e9ed2644d54469fe8f8f4d6bf64f67b957181abe6aabb308d6964015d4e1",
+  "c18_f_fusion_smoke.joblib": "bc85d319cb5ee03554abffa14a9a365ad2702f13a58e2132b8c09b29adcd1679",
+  "c18_f_A2_smoke.parquet": "0802611f709176c48d5d9de87a289bbca6aef48538de88c0bac066c2d2012e32"
+}

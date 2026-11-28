@@ -1,0 +1,94 @@
+{
+  "dataset": "2018",
+  "eval_seed": 5,
+  "attack_target": "retrained_hardened_fusion",
+  "attackers": {
+    "H0": {
+      "n": 3021,
+      "buildable": 3021,
+      "buildable_pct": 100.0,
+      "n_aligned": 3021,
+      "within_tol": {
+        "a_tree": 0.77,
+        "b_attacker_mod": 0.6351,
+        "c_rest": 0.5852,
+        "all77": 0.7124
+      },
+      "tree_feats_all_agree_frac": 0.0,
+      "s3_feats_all_agree_frac": 0.0172,
+      "models": {
+        "kitnet": {
+          "sim_detect": 0.0007,
+          "ext_detect": 0.3462
+        },
+        "timing_tree": {
+          "sim_detect": 0.6051,
+          "ext_detect": 0.5204
+        },
+        "retrained_hardened_tree": {
+          "sim_detect": 0.9967,
+          "ext_detect": 0.9676
+        },
+        "retrained_hardened_fusion": {
+          "sim_detect": 0.9954,
+          "ext_detect": 0.9669,
+          "stay_evasive_frac": 0.2143,
+          "sim_evaders": 14
+        }
+      }
+    },
+    "H2": {
+      "n": 3021,
+      "buildable": 3021,
+      "buildable_pct": 100.0,
+      "n_aligned": 3021,
+      "within_tol": {
+        "a_tree": 0.7604,
+        "b_attacker_mod": 0.6281,
+        "c_rest": 0.579,
+        "all77": 0.7038
+      },
+      "tree_feats_all_agree_frac": 0.0,
+      "s3_feats_all_agree_frac": 0.0285,
+      "models": {
+        "kitnet": {
+          "sim_detect": 0.0579,
+          "ext_detect": 0.3744
+        },
+        "timing_tree": {
+          "sim_detect": 0.6329,
+          "ext_detect": 0.4674
+        },
+        "retrained_hardened_tree": {
+          "sim_detect": 0.9967,
+          "ext_detect": 0.9686
+        },
+        "retrained_hardened_fusion": {
+          "sim_detect": 0.9954,
+          "ext_detect": 0.9676,
+          "stay_evasive_frac": 0.2857,
+          "sim_evaders": 14
+        }
+      }
+    }
+  },
+  "control_reference": {
+    "kitnet": {
+      "sim_detect": 0.0248,
+      "ext_detect": 0.0172
+    },
+    "timing_tree": {
+      "sim_detect": 0.9851,
+      "ext_detect": 0.5773
+    },
+    "retrained_hardened_tree": {
+      "sim_detect": 0.9997,
+      "ext_detect": 0.9884
+    },
+    "retrained_hardened_fusion": {
+      "sim_detect": 0.999,
+      "ext_detect": 0.9874
+    }
+  },
+  "free_disk_GB": 9.49
+}
