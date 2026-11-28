@@ -79,3 +79,7 @@ criteria + their SHA-256 are in `hashes/`.
   per type for speed/memory in N5b/N5c (uncapped in N5a); real-flow calibration ~0.95 either way.
 - Absolute paths and personal information have been stripped; `<HOME>`/`<REPO_*>` placeholders mark
   where machine-specific paths were.
+
+## Authors
+Hala Al Tabech and Karen Elmay, Beirut Arab University
+Supervisor: Dr. Mostafa Al Bizri
